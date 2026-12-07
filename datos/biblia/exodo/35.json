@@ -1,0 +1,147 @@
+{
+  "version": "RV1909",
+  "libro": "Éxodo",
+  "capitulo": 35,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Y MOISÉS hizo juntar toda la congregación de los hijos de Israel, y díjoles: Estas son las cosas que Jehová ha mandado que hagáis."
+    },
+    {
+      "numero": 2,
+      "texto": "Seis días se hará obra, mas el día séptimo os será santo, sábado de reposo á Jehová: cualquiera que en él hiciere obra, morirá."
+    },
+    {
+      "numero": 3,
+      "texto": "No encenderéis fuego en todas vuestras moradas en el día del sábado."
+    },
+    {
+      "numero": 4,
+      "texto": "Y habló Moisés á toda la congregación de los hijos de Israel, diciendo: Esto es lo que Jehová ha mandado, diciendo:"
+    },
+    {
+      "numero": 5,
+      "texto": "Tomad de entre vosotros ofrenda para Jehová: todo liberal de corazón la traerá á Jehová: oro, plata, metal;"
+    },
+    {
+      "numero": 6,
+      "texto": "Y cárdeno, y púrpura, y carmesí, y lino fino, y pelo de cabras;"
+    },
+    {
+      "numero": 7,
+      "texto": "Y cueros rojos de carneros, y cueros de tejones, y madera de Sittim;"
+    },
+    {
+      "numero": 8,
+      "texto": "Y aceite para la luminaria, y especias aromáticas para el aceite de la unción, y para el perfume aromático;"
+    },
+    {
+      "numero": 9,
+      "texto": "Y piedras de onix, y demás pedrería, para el ephod, y para el racional."
+    },
+    {
+      "numero": 10,
+      "texto": "Y todo sabio de corazón entre vosotros, vendrá y hará todas las cosas que Jehová ha mandado:"
+    },
+    {
+      "numero": 11,
+      "texto": "El tabernáculo, su tienda, y su cubierta, y sus anillos, y sus tablas, sus barras, sus columnas, y sus basas;"
+    },
+    {
+      "numero": 12,
+      "texto": "El arca, y sus varas, la cubierta, y el velo de la tienda;"
+    },
+    {
+      "numero": 13,
+      "texto": "La mesa, y sus varas, y todos sus vasos, y el pan de la proposición."
+    },
+    {
+      "numero": 14,
+      "texto": "El candelero de la luminaria, y sus vasos, y sus candilejas, y el aceite para la luminaria;"
+    },
+    {
+      "numero": 15,
+      "texto": "Y el altar del perfume, y sus varas, y el aceite de la unción, y el perfume aromático, y el pabellón de la puerta, para la entrada del tabernáculo;"
+    },
+    {
+      "numero": 16,
+      "texto": "El altar del holocausto, y su enrejado de metal, y sus varas, y todos sus vasos, y la fuente con su basa;"
+    },
+    {
+      "numero": 17,
+      "texto": "Las cortinas del atrio, sus columnas, y sus basas, y el pabellón de la puerta del atrio;"
+    },
+    {
+      "numero": 18,
+      "texto": "Las estacas del tabernáculo, y las estacas del atrio, y sus cuerdas;"
+    },
+    {
+      "numero": 19,
+      "texto": "Las vestiduras del servicio para ministrar en el santuario, las sagradas vestiduras de Aarón el sacerdote, y las vestiduras de sus hijos para servir en el sacerdocio."
+    },
+    {
+      "numero": 20,
+      "texto": "Y salió toda la congregación de los hijos de Israel de delante de Moisés."
+    },
+    {
+      "numero": 21,
+      "texto": "Y vino todo varón á quien su corazón estimuló, y todo aquel á quien su espíritu le dió voluntad, y trajeron ofrenda á Jehová para la obra del tabernáculo del testimonio, y para toda su fábrica, y para las sagradas vestiduras."
+    },
+    {
+      "numero": 22,
+      "texto": "Y vinieron así hombres como mujeres, todo voluntario de corazón, y trajeron cadenas y zarcillos, sortijas y brazaletes, y toda joya de oro; y cualquiera ofrecía ofrenda de oro á Jehová."
+    },
+    {
+      "numero": 23,
+      "texto": "Todo hombre que se hallaba con jacinto, ó púrpura, ó carmesí, ó lino fino, ó pelo de cabras, ó cueros rojos de carneros, ó cueros de tejones, lo traía."
+    },
+    {
+      "numero": 24,
+      "texto": "Cualquiera que ofrecía ofrenda de plata ó de metal, traía á Jehová la ofrenda: y todo el que se hallaba con madera de Sittim, traíala para toda la obra del servicio."
+    },
+    {
+      "numero": 25,
+      "texto": "Además todas las mujeres sabias de corazón hilaban de sus manos, y traían lo que habían hilado: cárdeno, ó púrpura, ó carmesí, ó lino fino."
+    },
+    {
+      "numero": 26,
+      "texto": "Y todas las mujeres cuyo corazón las levantó en sabiduría, hilaron pelos de cabras."
+    },
+    {
+      "numero": 27,
+      "texto": "Y los príncipes trajeron piedras de onix, y las piedras de los engastes para el ephod y el racional;"
+    },
+    {
+      "numero": 28,
+      "texto": "Y la especia aromática y aceite, para la luminaria, y para el aceite de la unción, y para el perfume aromático."
+    },
+    {
+      "numero": 29,
+      "texto": "De los hijos de Israel, así hombres como mujeres, todos los que tuvieron corazón voluntario para traer para toda la obra, que Jehová había mandado por medio de Moisés que hiciesen, trajeron ofrenda voluntaria á Jehová."
+    },
+    {
+      "numero": 30,
+      "texto": "Y dijo Moisés á los hijos de Israel: Mirad, Jehová ha nombrado á Bezaleel, hijo de Uri, hijo de Hur, de la tribu de Judá;"
+    },
+    {
+      "numero": 31,
+      "texto": "Y lo ha henchido de espíritu de Dios, en sabiduría, en inteligencia, y en ciencia, y en todo artificio,"
+    },
+    {
+      "numero": 32,
+      "texto": "Para proyectar inventos, para trabajar en oro, y en plata, y en metal,"
+    },
+    {
+      "numero": 33,
+      "texto": "Y en obra de pedrería para engastar, y en obra de madera, para trabajar en toda invención ingeniosa."
+    },
+    {
+      "numero": 34,
+      "texto": "Y ha puesto en su corazón el que pueda enseñar, así él como Aholiab, hijo de Ahisamac, de la tribu de Dan:"
+    },
+    {
+      "numero": 35,
+      "texto": "Y los ha henchido de sabiduría de corazón, para que hagan toda obra de artificio, y de invención, y de recamado en jacinto, y en púrpura, y en carmesí, y en lino fino, y en telar; para que hagan toda labor, é inventen todo diseño."
+    }
+  ]
+}
