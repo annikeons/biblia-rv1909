@@ -1,0 +1,13 @@
+
+{
+  "name": "Biblia",
+  "short_name": "Biblia",
+  "description": "Biblia Reina-Valera 1909 con herramientas de estudio.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171725",
+  "theme_color": "#171725",
+  "orientation": "portrait"
+}
