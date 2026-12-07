@@ -1,5 +1,6 @@
 
 {
+  "id": "/biblia-rv1909/",
   "name": "Biblia",
   "short_name": "Biblia",
   "description": "Biblia Reina-Valera 1909 con herramientas de estudio.",
@@ -9,5 +10,19 @@
   "display": "standalone",
   "background_color": "#171725",
   "theme_color": "#171725",
-  "orientation": "portrait"
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
