@@ -1,0 +1,51 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 16,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Michtham de David. GUÁRDAME, oh Dios, porque en ti he confiado."
+    },
+    {
+      "numero": 2,
+      "texto": "Dijiste, oh alma mía, á Jehová: Tú eres el Señor: mi bien á ti no aprovecha;"
+    },
+    {
+      "numero": 3,
+      "texto": "Sino á los santos que están en la tierra, y á los íntegros: toda mi afición en ellos."
+    },
+    {
+      "numero": 4,
+      "texto": "Multiplicaránse los dolores de aquellos que sirven diligentes á otro dios: no ofreceré yo sus libaciones de sangre, ni en mis labios tomaré sus nombres."
+    },
+    {
+      "numero": 5,
+      "texto": "Jehová es la porción de mi parte y de mi copa; tú sustentarás mi suerte."
+    },
+    {
+      "numero": 6,
+      "texto": "Las cuerdas me cayeron en lugares deleitosos, y es hermosa la heredad que me ha tocado."
+    },
+    {
+      "numero": 7,
+      "texto": "Bendeciré á Jehová que me aconseja: aun en las noches me enseñan mis riñones."
+    },
+    {
+      "numero": 8,
+      "texto": "A Jehová he puesto siempre delante de mí: porque está á mi diestra no seré conmovido."
+    },
+    {
+      "numero": 9,
+      "texto": "Alegróse por tanto mi corazón, y se gozó mi gloria: también mi carne reposará segura."
+    },
+    {
+      "numero": 10,
+      "texto": "Porque no dejarás mi alma en el sepulcro; ni permitirás que tu santo vea corrupción."
+    },
+    {
+      "numero": 11,
+      "texto": "Me mostrarás la senda de la vida: hartura de alegrías hay con tu rostro; deleites en tu diestra para siempre."
+    }
+  ]
+}

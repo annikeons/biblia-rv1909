@@ -1,0 +1,35 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 67,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Al Músico principal: en Neginoth: Salmo: Cántico. DIOS tenga misericordia de nosotros, y nos bendiga; haga resplandecer su rostro sobre nosotros (Selah);"
+    },
+    {
+      "numero": 2,
+      "texto": "Para que sea conocido en la tierra tu camino, en todas las gentes tu salud."
+    },
+    {
+      "numero": 3,
+      "texto": "Alábente los pueblos, oh Dios; alábente los pueblos todos."
+    },
+    {
+      "numero": 4,
+      "texto": "Alégrense y gócense las gentes; porque juzgarás los pueblos con equidad, y pastorearás las naciones en la tierra. (Selah.)"
+    },
+    {
+      "numero": 5,
+      "texto": "Alábente los pueblos, oh Dios: todos los pueblos te alaben."
+    },
+    {
+      "numero": 6,
+      "texto": "La tierra dará su fruto: nos bendecirá Dios, el Dios nuestro."
+    },
+    {
+      "numero": 7,
+      "texto": "Bendíganos Dios, y témanlo todos los fines de la tierra."
+    }
+  ]
+}

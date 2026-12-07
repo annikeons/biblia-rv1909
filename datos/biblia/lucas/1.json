@@ -1,0 +1,327 @@
+{
+  "version": "RV1909",
+  "libro": "Lucas",
+  "capitulo": 1,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "HABIENDO muchos tentado á poner en orden la historia de las cosas que entre nosotros han sido ciertísimas,"
+    },
+    {
+      "numero": 2,
+      "texto": "Como nos lo enseñaron los que desde el principio lo vieron por sus ojos, y fueron ministros de la palabra;"
+    },
+    {
+      "numero": 3,
+      "texto": "Me ha parecido también á mí, después de haber entendido todas las cosas desde el principio con diligencia, escribírtelas por orden, oh muy buen Teófilo,"
+    },
+    {
+      "numero": 4,
+      "texto": "Para que conozcas la verdad de las cosas en las cuales has sido enseñado."
+    },
+    {
+      "numero": 5,
+      "texto": "HUBO en los días de Herodes, rey de Judea, un sacerdote llamado Zacarías, de la suerte de Abías; y su mujer, de las hijas de Aarón, llamada Elisabet."
+    },
+    {
+      "numero": 6,
+      "texto": "Y eran ambos justos delante de Dios, andando sin reprensión en todos los mandamientos y estatutos del Señor."
+    },
+    {
+      "numero": 7,
+      "texto": "Y no tenían hijo, porque Elisabet era estéril, y ambos eran avanzados en días."
+    },
+    {
+      "numero": 8,
+      "texto": "Y aconteció que ejerciendo Zacarías el sacerdocio delante de Dios por el orden de su vez,"
+    },
+    {
+      "numero": 9,
+      "texto": "Conforme á la costumbre del sacerdocio, salió en suerte á poner el incienso, entrando en el templo del Señor."
+    },
+    {
+      "numero": 10,
+      "texto": "Y toda la multitud del pueblo estaba fuera orando á la hora del incienso."
+    },
+    {
+      "numero": 11,
+      "texto": "Y se le apareció el ángel del Señor puesto en pie á la derecha del altar del incienso."
+    },
+    {
+      "numero": 12,
+      "texto": "Y se turbó Zacarías viéndole, y cayó temor sobre él."
+    },
+    {
+      "numero": 13,
+      "texto": "Mas el ángel le dijo: Zacarías, no temas; porque tu oración ha sido oída, y tu mujer Elisabet te parirá un hijo, y llamarás su nombre Juan."
+    },
+    {
+      "numero": 14,
+      "texto": "Y tendrás gozo y alegría, y muchos se gozarán de su nacimiento."
+    },
+    {
+      "numero": 15,
+      "texto": "Porque será grande delante de Dios, y no beberá vino ni sidra; y será lleno del Espíritu Santo, aun desde el seno de su madre."
+    },
+    {
+      "numero": 16,
+      "texto": "Y á muchos de los hijos de Israel convertirá al Señor Dios de ellos."
+    },
+    {
+      "numero": 17,
+      "texto": "Porque él irá delante de él con el espíritu y virtud de Elías, para convertir los corazones de los padres á los hijos, y los rebeldes á la prudencia de los justos, para aparejar al Señor un pueblo apercibido."
+    },
+    {
+      "numero": 18,
+      "texto": "Y dijo Zacarías al ángel: ¿En qué conoceré esto? porque yo soy viejo, y mi mujer avanzada en días."
+    },
+    {
+      "numero": 19,
+      "texto": "Y respondiendo el ángel le dijo: Yo soy Gabriel, que estoy delante de Dios; y soy enviado á hablarte, y á darte estas buenas nuevas."
+    },
+    {
+      "numero": 20,
+      "texto": "Y he aquí estarás mudo y no podrás hablar, hasta el día que esto sea hecho, por cuanto no creíste á mis palabras, las cuales se cumplirán á su tiempo."
+    },
+    {
+      "numero": 21,
+      "texto": "Y el pueblo estaba esperando á Zacarías, y se maravillaban de que él se detuviese en el templo."
+    },
+    {
+      "numero": 22,
+      "texto": "Y saliendo, no les podía hablar: y entendieron que había visto visión en el templo: y él les hablaba por señas, y quedó mudo."
+    },
+    {
+      "numero": 23,
+      "texto": "Y fué, que cumplidos los días de su oficio, se vino á su casa."
+    },
+    {
+      "numero": 24,
+      "texto": "Y después de aquellos días concibió su mujer Elisabet, y se encubrió por cinco meses, diciendo:"
+    },
+    {
+      "numero": 25,
+      "texto": "Porque el Señor me ha hecho así en los días en que miró para quitar mi afrenta entre los hombres."
+    },
+    {
+      "numero": 26,
+      "texto": "Y al sexto mes, el ángel Gabriel fué enviado de Dios á una ciudad de Galilea, llamada Nazaret,"
+    },
+    {
+      "numero": 27,
+      "texto": "A una virgen desposada con un varón que se llamaba José, de la casa de David: y el nombre de la virgen era María."
+    },
+    {
+      "numero": 28,
+      "texto": "Y entrando el ángel á donde estaba, dijo, ¡Salve, muy favorecida! el Señor es contigo: bendita tú entre las mujeres."
+    },
+    {
+      "numero": 29,
+      "texto": "Mas ella, cuando le vió, se turbó de sus palabras, y pensaba qué salutación fuese ésta."
+    },
+    {
+      "numero": 30,
+      "texto": "Entonces el ángel le dijo: María, no temas, porque has hallado gracia cerca de Dios."
+    },
+    {
+      "numero": 31,
+      "texto": "Y he aquí, concebirás en tu seno, y parirás un hijo, y llamarás su nombre JESUS."
+    },
+    {
+      "numero": 32,
+      "texto": "Este será grande, y será llamado Hijo del Altísimo: y le dará el Señor Dios el trono de David su padre:"
+    },
+    {
+      "numero": 33,
+      "texto": "Y reinará en la casa de Jacob por siempre; y de su reino no habrá fin."
+    },
+    {
+      "numero": 34,
+      "texto": "Entonces María dijo al ángel: ¿Cómo será esto? porque no conozco varón."
+    },
+    {
+      "numero": 35,
+      "texto": "Y respondiendo el ángel le dijo: El Espíritu Santo vendrá sobre ti, y la virtud del Altísimo te hará sombra; por lo cual también lo Santo que nacerá, será llamado Hijo de Dios."
+    },
+    {
+      "numero": 36,
+      "texto": "Y he aquí, Elisabet tu parienta, también ella ha concebido hijo en su vejez; y este es el sexto mes á ella que es llamada la estéril:"
+    },
+    {
+      "numero": 37,
+      "texto": "Porque ninguna cosa es imposible para Dios."
+    },
+    {
+      "numero": 38,
+      "texto": "Entonces María dijo: He aquí la sierva del Señor; hágase á mí conforme á tu palabra. Y el ángel partió de ella."
+    },
+    {
+      "numero": 39,
+      "texto": "En aquellos días levantándose María, fué á la montaña con priesa, á una ciudad de Judá;"
+    },
+    {
+      "numero": 40,
+      "texto": "Y entró en casa de Zacarías, y saludó á Elisabet."
+    },
+    {
+      "numero": 41,
+      "texto": "Y aconteció, que como oyó Elisabet la salutación de María, la criatura saltó en su vientre; y Elisabet fué llena del Espíritu Santo,"
+    },
+    {
+      "numero": 42,
+      "texto": "Y exclamó á gran voz, y dijo: Bendita tú entre las mujeres, y bendito el fruto de tu vientre."
+    },
+    {
+      "numero": 43,
+      "texto": "¿Y de dónde esto á mí, que la madre de mi Señor venga á mí?"
+    },
+    {
+      "numero": 44,
+      "texto": "Porque he aquí, como llegó la voz de tu salutación á mis oídos, la criatura saltó de alegría en mi vientre."
+    },
+    {
+      "numero": 45,
+      "texto": "Y bienaventurada la que creyó, porque se cumplirán las cosas que le fueron dichas de parte del Señor."
+    },
+    {
+      "numero": 46,
+      "texto": "Entonces María dijo: engrandece mi alma al Señor;"
+    },
+    {
+      "numero": 47,
+      "texto": "Y mi espíritu se alegró en Dios mi Salvador."
+    },
+    {
+      "numero": 48,
+      "texto": "Porque ha mirado á la bajeza de su criada; porque he aquí, desde ahora me dirán bienaventurada todas las generaciones."
+    },
+    {
+      "numero": 49,
+      "texto": "Porque me ha hecho grandes cosas el Poderoso; y santo es su nombre."
+    },
+    {
+      "numero": 50,
+      "texto": "Y su misericordia de generación á generación á los que le temen."
+    },
+    {
+      "numero": 51,
+      "texto": "Hizo valentía con su brazo: esparció los soberbios del pensamiento de su corazón."
+    },
+    {
+      "numero": 52,
+      "texto": "Quitó los poderosos de los tronos, y levantó á los humildes."
+    },
+    {
+      "numero": 53,
+      "texto": "A los hambrientos hinchió de bienes; y á los ricos envió vacíos."
+    },
+    {
+      "numero": 54,
+      "texto": "Recibió á Israel su siervo, acordándose de la misericordia,"
+    },
+    {
+      "numero": 55,
+      "texto": "Como habló á nuestros padres á Abraham y á su simiente para siempre."
+    },
+    {
+      "numero": 56,
+      "texto": "Y se quedó María con ella como tres meses: después se volvió á su casa."
+    },
+    {
+      "numero": 57,
+      "texto": "Y á Elisabet se le cumplió el tiempo de parir, y parió un hijo."
+    },
+    {
+      "numero": 58,
+      "texto": "Y oyeron los vecinos y los parientes que Dios había hecho con ella grande misericordia, y se alegraron con ella."
+    },
+    {
+      "numero": 59,
+      "texto": "Y aconteció, que al octavo día vinieron para circuncidar al niño; y le llamaban del nombre de su padre, Zacarías."
+    },
+    {
+      "numero": 60,
+      "texto": "Y respondiendo su madre, dijo: No; sino Juan será llamado."
+    },
+    {
+      "numero": 61,
+      "texto": "Y le dijeron: ¿Por qué? nadie hay en tu parentela que se llame de este nombre."
+    },
+    {
+      "numero": 62,
+      "texto": "Y hablaron por señas á su padre, cómo le quería llamar."
+    },
+    {
+      "numero": 63,
+      "texto": "Y demandando la tablilla, escribió, diciendo: Juan es su nombre. Y todos se maravillaron."
+    },
+    {
+      "numero": 64,
+      "texto": "Y luego fué abierta su boca y su lengua, y habló bendiciendo á Dios."
+    },
+    {
+      "numero": 65,
+      "texto": "Y fué un temor sobre todos los vecinos de ellos; y en todas las montañas de Judea fueron divulgadas todas estas cosas."
+    },
+    {
+      "numero": 66,
+      "texto": "Y todos los que las oían, las conservaban en su corazón, diciendo: ¿Quién será este niño? Y la mano del Señor estaba con él."
+    },
+    {
+      "numero": 67,
+      "texto": "Y Zacarías su padre fué lleno de Espíritu Santo, y profetizó, diciendo:"
+    },
+    {
+      "numero": 68,
+      "texto": "Bendito el Señor Dios de Israel, que ha visitado y hecho redención á su pueblo,"
+    },
+    {
+      "numero": 69,
+      "texto": "Y nos alzó un cuerno de salvación en la casa de David su siervo,"
+    },
+    {
+      "numero": 70,
+      "texto": "Como habló por boca de sus santos profetas que fueron desde el principio:"
+    },
+    {
+      "numero": 71,
+      "texto": "Salvación de nuestros enemigos, y de mano de todos los que nos aborrecieron;"
+    },
+    {
+      "numero": 72,
+      "texto": "Para hacer misericordia con nuestros padres, y acordándose de su santo pacto;"
+    },
+    {
+      "numero": 73,
+      "texto": "Del juramento que juró á Abraham nuestro padre, que nos había de dar,"
+    },
+    {
+      "numero": 74,
+      "texto": "Que sin temor librados de nuestros enemigos, le serviríamos"
+    },
+    {
+      "numero": 75,
+      "texto": "En santidad y en justicia delante de él, todos los días nuestros."
+    },
+    {
+      "numero": 76,
+      "texto": "Y tú, niño, profeta del Altísimo serás llamado; porque irás ante la faz del Señor, para aparejar sus caminos;"
+    },
+    {
+      "numero": 77,
+      "texto": "Dando conocimiento de salud á su pueblo, para remisión de sus pecados,"
+    },
+    {
+      "numero": 78,
+      "texto": "Por las entrañas de misericordia de nuestro Dios, con que nos visitó de lo alto el Oriente,"
+    },
+    {
+      "numero": 79,
+      "texto": "Para dar luz á los que habitan en tinieblas y en sombra de muerte; para encaminar nuestros pies por camino de paz."
+    },
+    {
+      "numero": 80,
+      "texto": "Y el niño crecía, y se fortalecía en espíritu: y estuvo en los desiertos hasta el día que se mostró á Israel."
+    }
+  ]
+}

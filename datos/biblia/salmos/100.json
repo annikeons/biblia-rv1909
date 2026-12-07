@@ -1,0 +1,27 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 100,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de alabanza. CANTAD alegres á Dios, habitantes de toda la tierra."
+    },
+    {
+      "numero": 2,
+      "texto": "Servid á Jehová con alegría: venid ante su acatamiento con regocijo."
+    },
+    {
+      "numero": 3,
+      "texto": "Reconoced que Jehová él es Dios: él nos hizo, y no nosotros á nosotros mismos; pueblo suyo somos, y ovejas de su prado."
+    },
+    {
+      "numero": 4,
+      "texto": "Entrad por sus puertas con reconocimiento, por sus atrios con alabanza: alabadle, bendecid su nombre."
+    },
+    {
+      "numero": 5,
+      "texto": "Porque Jehová es bueno: para siempre es su misericordia, y su verdad por todas las generaciones."
+    }
+  ]
+}

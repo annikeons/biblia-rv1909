@@ -1,0 +1,167 @@
+{
+  "version": "RV1909",
+  "libro": "Hebreos",
+  "capitulo": 11,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "ES pues la fe la sustancia de las cosas que se esperan, la demostración de las cosas que no se ven."
+    },
+    {
+      "numero": 2,
+      "texto": "Porque por ella alcanzaron testimonio los antiguos."
+    },
+    {
+      "numero": 3,
+      "texto": "Por la fe entendemos haber sido compuestos los siglos por la palabra de Dios, siendo hecho lo que se ve, de lo que no se veía."
+    },
+    {
+      "numero": 4,
+      "texto": "Por la fe Abel ofreció á Dios mayor sacrificio que Caín, por la cual alcanzó testimonio de que era justo, dando Dios testimonio á sus presentes; y difunto, aun habla por ella."
+    },
+    {
+      "numero": 5,
+      "texto": "Por la fe Enoc fué traspuesto para no ver muerte, y no fué hallado, porque lo traspuso Dios. Y antes que fuese traspuesto, tuvo testimonio de haber agradado á Dios."
+    },
+    {
+      "numero": 6,
+      "texto": "Empero sin fe es imposible agradar á Dios; porque es menester que el que á Dios se allega, crea que le hay, y que es galardonador de los que le buscan."
+    },
+    {
+      "numero": 7,
+      "texto": "Por la fe Noé, habiendo recibido respuesta de cosas que aun no se veían, con temor aparejó el arca en que su casa se salvase: por la cual fe condenó al mundo, y fué hecho heredero de la justicia que es por la fe."
+    },
+    {
+      "numero": 8,
+      "texto": "Por la fe Abraham, siendo llamado, obedeció para salir al lugar que había de recibir por heredad; y salió sin saber dónde iba."
+    },
+    {
+      "numero": 9,
+      "texto": "Por fe habitó en la tierra prometida como en tierra ajena, morando en cabañas con Isaac y Jacob, herederos juntamente de la misma promesa:"
+    },
+    {
+      "numero": 10,
+      "texto": "Porque esperaba ciudad con fundamentos, el artífice y hacedor de la cual es Dios."
+    },
+    {
+      "numero": 11,
+      "texto": "Por la fe también la misma Sara, siendo estéril, recibió fuerza para concebir simiente; y parió aun fuera del tiempo de la edad, porque creyó ser fiel el que lo había prometido."
+    },
+    {
+      "numero": 12,
+      "texto": "Por lo cual también, de uno, y ése ya amortecido, salieron como las estrellas del cielo en multitud, y como la arena innumerable que está á la orilla de la mar."
+    },
+    {
+      "numero": 13,
+      "texto": "Conforme á la fe murieron todos éstos sin haber recibido las promesas, sino mirándolas de lejos, y creyéndolas, y saludándolas, y confesando que eran peregrinos y advenedizos sobre la tierra."
+    },
+    {
+      "numero": 14,
+      "texto": "Porque los que esto dicen, claramente dan á entender que buscan una patria."
+    },
+    {
+      "numero": 15,
+      "texto": "Que si se acordaran de aquella de donde salieron, cierto tenían tiempo para volverse:"
+    },
+    {
+      "numero": 16,
+      "texto": "Empero deseaban la mejor, es á saber, la celestial; por lo cual Dios no se avergüenza de llamarse Dios de ellos: porque les había aparejado ciudad."
+    },
+    {
+      "numero": 17,
+      "texto": "Por fe ofreció Abraham á Isaac cuando fué probado, y ofrecía al unigénito el que había recibido las promesas,"
+    },
+    {
+      "numero": 18,
+      "texto": "Habiéndole sido dicho: En Isaac te será llamada simiente:"
+    },
+    {
+      "numero": 19,
+      "texto": "Pensando que aun de los muertos es Dios poderoso para levantar; de donde también le volvió á recibir por figura."
+    },
+    {
+      "numero": 20,
+      "texto": "Por fe bendijo Isaac á Jacob y á Esaú respecto á cosas que habían de ser."
+    },
+    {
+      "numero": 21,
+      "texto": "Por fe Jacob, muriéndose, bendijo á cada uno de los hijos de José, y adoró estribando sobre la punta de su bordón."
+    },
+    {
+      "numero": 22,
+      "texto": "Por fe José, muriéndose, se acordó de la partida de los hijos de Israel; y dió mandamiento acerca de sus huesos."
+    },
+    {
+      "numero": 23,
+      "texto": "Por fe Moisés, nacido, fué escondido de sus padres por tres meses, porque le vieron hermoso niño; y no temieron el mandamiento del rey."
+    },
+    {
+      "numero": 24,
+      "texto": "Por fe Moisés, hecho ya grande, rehusó ser llamado hijo de la hija de Faraón;"
+    },
+    {
+      "numero": 25,
+      "texto": "Escogiendo antes ser afligido con el pueblo de Dios, que gozar de comodidades temporales de pecado."
+    },
+    {
+      "numero": 26,
+      "texto": "Teniendo por mayores riquezas el vituperio de Cristo que los tesoros de los Egipcios; porque miraba á la remuneración."
+    },
+    {
+      "numero": 27,
+      "texto": "Por fe dejó á Egipto, no temiendo la ira del rey; porque se sostuvo como viendo al Invisible."
+    },
+    {
+      "numero": 28,
+      "texto": "Por fe celebró la pascua y el derramamiento de la sangre, para que el que mataba los primogénitos no los tocase."
+    },
+    {
+      "numero": 29,
+      "texto": "Por fe pasaron el mar Bermejo como por tierra seca: lo cual probando los Egipcios, fueron sumergidos."
+    },
+    {
+      "numero": 30,
+      "texto": "Por fe cayeron los muros de Jericó con rodearlos siete días."
+    },
+    {
+      "numero": 31,
+      "texto": "Por fe Rahab la ramera no pereció juntamente con los incrédulos, habiendo recibido á los espías con paz."
+    },
+    {
+      "numero": 32,
+      "texto": "¿Y qué más digo? porque el tiempo me faltará contando de Gedeón, de Barac, de Samsón, de Jephté, de David, de Samuel, y de los profetas:"
+    },
+    {
+      "numero": 33,
+      "texto": "Que por fe ganaron reinos, obraron justicia, alcanzaron promesas, taparon las bocas de leones,"
+    },
+    {
+      "numero": 34,
+      "texto": "Apagaron fuegos impetuosos, evitaron filo de cuchillo, convalecieron de enfermedades, fueron hechos fuertes en batallas, trastornaron campos de extraños."
+    },
+    {
+      "numero": 35,
+      "texto": "Las mujeres recibieron sus muertos por resurrección; unos fueron estirados, no aceptando el rescate, para ganar mejor resurrección;"
+    },
+    {
+      "numero": 36,
+      "texto": "Otros experimentaron vituperios y azotes; y á más de esto prisiones y cárceles;"
+    },
+    {
+      "numero": 37,
+      "texto": "Fueron apedreados, aserrados, tentados, muertos á cuchillo; anduvieron de acá para allá cubiertos de pieles de ovejas y de cabras, pobres, angustiados, maltratados;"
+    },
+    {
+      "numero": 38,
+      "texto": "De los cuales el mundo no era digno; perdidos por los desiertos, por los montes, por las cuevas y por las cavernas de la tierra."
+    },
+    {
+      "numero": 39,
+      "texto": "Y todos éstos, aprobados por testimonio de la fe, no recibieron la promesa;"
+    },
+    {
+      "numero": 40,
+      "texto": "Proveyendo Dios alguna cosa mejor para nosotros, para que no fuesen perfeccionados sin nosotros."
+    }
+  ]
+}

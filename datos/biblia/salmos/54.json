@@ -1,0 +1,35 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 54,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Al Músico principal: en Neginoth: Masquil de David, cuando vinieron los Zipheos y dijeron á Saúl: ¿No está David escondido en nuestra tierra? OH Dios, sálvame por tu nombre, y con tu poder defiéndeme."
+    },
+    {
+      "numero": 2,
+      "texto": "Oh Dios, oye mi oración; escucha las razones de mi boca."
+    },
+    {
+      "numero": 3,
+      "texto": "Porque extraños se han levantado contra mí, y fuertes buscan mi alma: no han puesto á Dios delante de sí. (Selah.)"
+    },
+    {
+      "numero": 4,
+      "texto": "He aquí, Dios es el que me ayuda; el Señor es con los que sostienen mi vida."
+    },
+    {
+      "numero": 5,
+      "texto": "El volverá el mal á mis enemigos: córtalos por tu verdad."
+    },
+    {
+      "numero": 6,
+      "texto": "Voluntariamente sacrificaré á ti; alabaré tu nombre, oh Jehová, porque es bueno."
+    },
+    {
+      "numero": 7,
+      "texto": "Porque me ha librado de toda angustia, y en mis enemigos vieron mis ojos mi deseo."
+    }
+  ]
+}

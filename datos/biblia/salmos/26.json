@@ -1,0 +1,55 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 26,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David. JÚZGAME, oh Jehová, porque yo en mi integridad he andado: confiado he asimismo en Jehová, no vacilaré."
+    },
+    {
+      "numero": 2,
+      "texto": "Pruébame, oh Jehová, y sondéame: examina mis riñones y mi corazón."
+    },
+    {
+      "numero": 3,
+      "texto": "Porque tu misericordia está delante de mis ojos, y en tu verdad ando."
+    },
+    {
+      "numero": 4,
+      "texto": "No me he sentado con hombres de falsedad; ni entré con los que andan encubiertamente."
+    },
+    {
+      "numero": 5,
+      "texto": "Aborrecí la reunión de los malignos, y con los impíos nunca me senté."
+    },
+    {
+      "numero": 6,
+      "texto": "Lavaré en inocencia mis manos, y andaré alrededor de tu altar, oh Jehová:"
+    },
+    {
+      "numero": 7,
+      "texto": "Para exclamar con voz de acción de gracias, y para contar todas tus maravillas."
+    },
+    {
+      "numero": 8,
+      "texto": "Jehová, la habitación de tu casa he amado, y el lugar del tabernáculo de tu gloria."
+    },
+    {
+      "numero": 9,
+      "texto": "No juntes con los pecadores mi alma, ni con los hombres de sangres mi vida:"
+    },
+    {
+      "numero": 10,
+      "texto": "En cuyas manos está el mal, y su diestra está llena de sobornos."
+    },
+    {
+      "numero": 11,
+      "texto": "Yo empero andaré en mi integridad: redímeme, y ten misericordia de mí."
+    },
+    {
+      "numero": 12,
+      "texto": "Mi pie ha estado en rectitud: en las congregaciones bendeciré á Jehová."
+    }
+  ]
+}

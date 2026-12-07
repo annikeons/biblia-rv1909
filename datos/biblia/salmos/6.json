@@ -1,0 +1,47 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 6,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Al Músico principal: en Neginoth sobre Seminith: Salmo de David. JEHOVÁ, no me reprendas en tu furor, ni me castigues con tu ira."
+    },
+    {
+      "numero": 2,
+      "texto": "Ten misericordia de mí, oh Jehová, porque yo estoy debilitado: sáname, oh Jehová, porque mis huesos están conmovidos."
+    },
+    {
+      "numero": 3,
+      "texto": "Mi alma asimismo está muy conturbada: y tú, Jehová, ¿hasta cuándo?"
+    },
+    {
+      "numero": 4,
+      "texto": "Vuelve, oh Jehová, libra mi alma; sálvame por tu misericordia."
+    },
+    {
+      "numero": 5,
+      "texto": "Porque en la muerte no hay memoria de ti: ¿quién te loará en el sepulcro?"
+    },
+    {
+      "numero": 6,
+      "texto": "Heme consumido á fuerza de gemir: todas las noches inundo mi lecho, riego mi estrado con mis lágrimas."
+    },
+    {
+      "numero": 7,
+      "texto": "Mis ojos están carcomidos de descontento; hanse envejecido á causa de todos mis angustiadores."
+    },
+    {
+      "numero": 8,
+      "texto": "Apartaos de mí, todos los obradores de iniquidad; porque Jehová ha oído la voz de mi lloro."
+    },
+    {
+      "numero": 9,
+      "texto": "Jehová ha oído mi ruego; ha recibido Jehová mi oración."
+    },
+    {
+      "numero": 10,
+      "texto": "Se avergonzarán, y turbaránse mucho todos mis enemigos; volveránse y serán avergonzados subitáneamente."
+    }
+  ]
+}

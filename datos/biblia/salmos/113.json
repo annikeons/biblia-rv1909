@@ -1,0 +1,43 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 113,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Aleluya. ALABAD, siervos de Jehová, alabad el nombre de Jehová."
+    },
+    {
+      "numero": 2,
+      "texto": "Sea el nombre de Jehová bendito, desde ahora y para siempre."
+    },
+    {
+      "numero": 3,
+      "texto": "Desde el nacimiento del sol hasta donde se pone, sea alabado el nombre de Jehová."
+    },
+    {
+      "numero": 4,
+      "texto": "Alto sobre todas las naciones es Jehová; sobre los cielos su gloria."
+    },
+    {
+      "numero": 5,
+      "texto": "¿Quién como Jehová nuestro Dios, que ha enaltecido su habitación,"
+    },
+    {
+      "numero": 6,
+      "texto": "Que se humilla á mirar en el cielo y en la tierra?"
+    },
+    {
+      "numero": 7,
+      "texto": "El levanta del polvo al pobre, y al menesteroso alza del estiércol,"
+    },
+    {
+      "numero": 8,
+      "texto": "Para hacerlos sentar con los príncipes, con los príncipes de su pueblo."
+    },
+    {
+      "numero": 9,
+      "texto": "El hace habitar en familia á la estéril, gozosa en ser madre de hijos. Aleluya."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": "RV1909",
+  "libro": "Job",
+  "capitulo": 25,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Y RESPONDIÓ Bildad Suhita, y dijo:"
+    },
+    {
+      "numero": 2,
+      "texto": "El señorío y el temor están con él: él hace paz en sus alturas."
+    },
+    {
+      "numero": 3,
+      "texto": "¿Tienen sus ejércitos número? ¿y sobre quién no está su luz?"
+    },
+    {
+      "numero": 4,
+      "texto": "¿Cómo pues se justificará el hombre con Dios? ¿y cómo será limpio el que nace de mujer?"
+    },
+    {
+      "numero": 5,
+      "texto": "He aquí que ni aun la misma luna será resplandeciente, ni las estrellas son limpias delante de sus ojos:"
+    },
+    {
+      "numero": 6,
+      "texto": "¿Cuánto menos el hombre que es un gusano, y el hijo de hombre, también gusano?"
+    }
+  ]
+}

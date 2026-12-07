@@ -1,0 +1,331 @@
+{
+  "version": "RV1909",
+  "libro": "1 Crónicas",
+  "capitulo": 6,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "LOS hijos de Leví: Gersón, Coath, y Merari."
+    },
+    {
+      "numero": 2,
+      "texto": "Los hijos de Coath: Amram, Ishar, Hebrón y Uzziel."
+    },
+    {
+      "numero": 3,
+      "texto": "Los hijos de Amram: Aarón, Moisés, y Mariam. Los hijos de Aarón: Nadab, Abiú, Eleazar, é Ithamar."
+    },
+    {
+      "numero": 4,
+      "texto": "Eleazar engendró á Phinees, y Phinees engendró á Abisua:"
+    },
+    {
+      "numero": 5,
+      "texto": "Y Abisua engendró á Bucci, y Bucci engendró á Uzzi;"
+    },
+    {
+      "numero": 6,
+      "texto": "Y Uzzi engendró á Zeraías, y Zeraías engendró á Meraioth;"
+    },
+    {
+      "numero": 7,
+      "texto": "Y Meraioth engendró á Amarías, y Amarías engendró á Achîtob;"
+    },
+    {
+      "numero": 8,
+      "texto": "Y Achîtob engendró á Sadoc, y Sadoc engendró á Achîmaas;"
+    },
+    {
+      "numero": 9,
+      "texto": "Y Achîmaas engendró á Azarías, y Azarías engendró á Johanan;"
+    },
+    {
+      "numero": 10,
+      "texto": "Y Johanan engendró á Azarías, el que tuvo el sacerdocio en la casa que Salomón edificó en Jerusalem;"
+    },
+    {
+      "numero": 11,
+      "texto": "Y Azarías engendró á Amarías, y Amarías engendró á Achîtob;"
+    },
+    {
+      "numero": 12,
+      "texto": "Y Achîtob engendró á Sadoc, y Sadoc engendró á Sallum;"
+    },
+    {
+      "numero": 13,
+      "texto": "Y Sallum engendró á Hilcías, é Hilcías engendró á Azarías;"
+    },
+    {
+      "numero": 14,
+      "texto": "Y Azarías engendró á Seraíah, y Seraíah engendró á Josadec."
+    },
+    {
+      "numero": 15,
+      "texto": "Y Josadec fué cautivo cuando Jehová trasportó á Judá y á Jerusalem por mano de Nabucodonosor."
+    },
+    {
+      "numero": 16,
+      "texto": "Los hijos de Leví: Gersón, Coath, y Merari."
+    },
+    {
+      "numero": 17,
+      "texto": "Y estos son los nombres de los hijos de Gersón: Libni, y Simi."
+    },
+    {
+      "numero": 18,
+      "texto": "Los hijos de Coath: Amram, Ishar, Hebrón, y Uzziel."
+    },
+    {
+      "numero": 19,
+      "texto": "Los hijos de Merari: Mahali, y Musi. Estas son las familias de Leví, según sus descendencias."
+    },
+    {
+      "numero": 20,
+      "texto": "Gersón: Libni su hijo, Joath su hijo, Zimma su hijo,"
+    },
+    {
+      "numero": 21,
+      "texto": "Joab su hijo, Iddo su hijo, Zera su hijo, Jeothrai su hijo."
+    },
+    {
+      "numero": 22,
+      "texto": "Los hijos de Coath: Aminadab su hijo, Coré su hijo, Asir su hijo,"
+    },
+    {
+      "numero": 23,
+      "texto": "Elcana su hijo, Abiasaph su hijo, Asir su hijo,"
+    },
+    {
+      "numero": 24,
+      "texto": "Thahath su hijo, Uriel su hijo, Uzzia su hijo, y Saúl su hijo."
+    },
+    {
+      "numero": 25,
+      "texto": "Los hijos de Elcana: Amasai, Achîmoth, y Elcana."
+    },
+    {
+      "numero": 26,
+      "texto": "Los hijos de Elcana: Sophai su hijo, Nahath su hijo,"
+    },
+    {
+      "numero": 27,
+      "texto": "Eliab su hijo, Jeroham su hijo, Elcana su hijo."
+    },
+    {
+      "numero": 28,
+      "texto": "Los hijos de Samuel: el primogénito Vasni, y Abías."
+    },
+    {
+      "numero": 29,
+      "texto": "Los hijos de Merari: Mahali, Libni su hijo, Simi su hijo, Uzza su hijo,"
+    },
+    {
+      "numero": 30,
+      "texto": "Sima su hijo, Haggía su hijo, Assía su hijo."
+    },
+    {
+      "numero": 31,
+      "texto": "Y estos son á los que David dió cargo de las cosas de la música de la casa de Jehová, después que el arca tuvo reposo:"
+    },
+    {
+      "numero": 32,
+      "texto": "Los cuales servían delante de la tienda del tabernáculo del testimonio en cantares, hasta que Salomón edificó la casa de Jehová en Jerusalem: después estuvieron en su ministerio según su costumbre."
+    },
+    {
+      "numero": 33,
+      "texto": "Estos pues con sus hijos asistían: de los hijos de Coath, Hemán cantor, hijo de Joel, hijo de Samuel;"
+    },
+    {
+      "numero": 34,
+      "texto": "Hijo de Elcana, hijo de Jeroham, hijo de Eliel, hijo de Thoa;"
+    },
+    {
+      "numero": 35,
+      "texto": "Hijo de Suph, hijo de Elcana, hijo Mahath, hijo de Amasai;"
+    },
+    {
+      "numero": 36,
+      "texto": "Hijo de Elcana, hijo de Joel, hijo de Azarías, hijo de Sophonías;"
+    },
+    {
+      "numero": 37,
+      "texto": "Hijo de Thahat, hijo de Asir, hijo de Abiasaph, hijo de Core;"
+    },
+    {
+      "numero": 38,
+      "texto": "Hijo de Ishar, hijo de Coath, hijo de Leví, hijo de Israel."
+    },
+    {
+      "numero": 39,
+      "texto": "Y su hermano Asaph, el cual estaba á su mano derecha: Asaph, hijo de Berachîas, hijo de Sima;"
+    },
+    {
+      "numero": 40,
+      "texto": "Hijo de Michâel, hijo de Baasías, hijo de Malchîas;"
+    },
+    {
+      "numero": 41,
+      "texto": "Hijo de Athanai, hijo de Zera, hijo de Adaia;"
+    },
+    {
+      "numero": 42,
+      "texto": "Hijo de Ethán, hijo de Zimma, hijo de Simi;"
+    },
+    {
+      "numero": 43,
+      "texto": "Hijo de Jahat, hijo de Gersón, hijo de Leví."
+    },
+    {
+      "numero": 44,
+      "texto": "Mas los hijos de Merari sus hermanos estaban á la mano siniestra, es á saber, Ethán hijo de Chîsi, hijo de Abdi, hijo de Maluch;"
+    },
+    {
+      "numero": 45,
+      "texto": "Hijo de Hasabías, hijo de Amasías, hijo de Hilcías;"
+    },
+    {
+      "numero": 46,
+      "texto": "Hijo de Amasai, hijo de Bani, hijo de Semer;"
+    },
+    {
+      "numero": 47,
+      "texto": "Hijo de Mahali, hijo de Musi, hijo de Merari, hijo de Leví."
+    },
+    {
+      "numero": 48,
+      "texto": "Y sus hermanos los Levitas fueron puestos sobre todo el ministerio del tabernáculo de la casa de Dios."
+    },
+    {
+      "numero": 49,
+      "texto": "Mas Aarón y sus hijos ofrecían perfume sobre el altar del holocausto, y sobre el altar del perfume, en toda la obra del lugar santísimo, y para hacer las expiaciones sobre Israel, conforme á todo lo que Moisés siervo de Dios había mandado."
+    },
+    {
+      "numero": 50,
+      "texto": "Y los hijos de Aarón son estos: Eleazar su hijo, Phinees su hijo, Abisua su hijo;"
+    },
+    {
+      "numero": 51,
+      "texto": "Bucci su hijo, Uzzi su hijo, Zeraías su hijo;"
+    },
+    {
+      "numero": 52,
+      "texto": "Meraioth su hijo, Amarías su hijo, Achîtob su hijo;"
+    },
+    {
+      "numero": 53,
+      "texto": "Sadoc su hijo, Achîmaas su hijo."
+    },
+    {
+      "numero": 54,
+      "texto": "Y estas son sus habitaciones, conforme á sus domicilios y sus términos, las de los hijos de Aarón por las familias de los Coathitas, porque de ellos fué la suerte:"
+    },
+    {
+      "numero": 55,
+      "texto": "Les dieron pues á Hebrón en tierra de Judá, y sus ejidos alrededor de ella."
+    },
+    {
+      "numero": 56,
+      "texto": "Mas el territorio de la ciudad y sus aldeas se dieron á Caleb, hijo de Jephone."
+    },
+    {
+      "numero": 57,
+      "texto": "Y á los hijos de Aarón dieron las ciudades de Judá de acogimiento, es á saber, á Hebrón, y á Libna con sus ejidos;"
+    },
+    {
+      "numero": 58,
+      "texto": "A Jathir, y Esthemoa con sus ejidos, y á Hilem con sus ejidos, y á Debir con sus ejidos;"
+    },
+    {
+      "numero": 59,
+      "texto": "A Asán con sus ejidos, y á Beth-semes con sus ejidos:"
+    },
+    {
+      "numero": 60,
+      "texto": "Y de la tribu de Benjamín, á Geba con sus ejidos, y á Alemeth con sus ejidos, y á Anathoth con sus ejidos. Todas sus ciudades fueron trece ciudades, repartidas por sus linajes."
+    },
+    {
+      "numero": 61,
+      "texto": "A los hijos de Coath, que quedaron de su parentela, dieron diez ciudades de la media tribu de Manasés por suerte."
+    },
+    {
+      "numero": 62,
+      "texto": "Y á los hijos de Gersón, por sus linajes, dieron de la tribu de Issachâr, y de la tribu de Aser, y de la tribu de Nephtalí, y de la tribu de Manasés en Basán, trece ciudades."
+    },
+    {
+      "numero": 63,
+      "texto": "Y á los hijos de Merari, por sus linajes, de la tribu de Rubén, y de la tribu de Gad, y de la tribu de Zabulón, se dieron por suerte doce ciudades."
+    },
+    {
+      "numero": 64,
+      "texto": "Y dieron los hijos de Israel á los Levitas ciudades con sus ejidos."
+    },
+    {
+      "numero": 65,
+      "texto": "Y dieron por suerte de la tribu de los hijos de Judá, y de la tribu de los hijos de Simeón, y de la tribu de los hijos de Benjamín, las ciudades que nombraron por sus nombres."
+    },
+    {
+      "numero": 66,
+      "texto": "Y á los linajes de los hijos de Coath dieron ciudades con sus términos de la tribu de Ephraim."
+    },
+    {
+      "numero": 67,
+      "texto": "Y diéronles las ciudades de acogimiento, á Sichêm con sus ejidos en el monte de Ephraim, y á Gezer con sus ejidos,"
+    },
+    {
+      "numero": 68,
+      "texto": "Y á Jocmeam con sus ejidos, y á Beth-oron con sus ejidos,"
+    },
+    {
+      "numero": 69,
+      "texto": "Y á Ajalón con sus ejidos, y á Gath-rimmón con sus ejidos."
+    },
+    {
+      "numero": 70,
+      "texto": "De la media tribu de Manasés, á Aner con sus ejidos, y á Bilam con sus ejidos, para los del linaje de los hijos de Coath que habían quedado."
+    },
+    {
+      "numero": 71,
+      "texto": "Y á los hijos de Gersón dieron de la familia de la media tribu de Manasés, á Golan en Basán con sus ejidos y á Astharoth con sus ejidos;"
+    },
+    {
+      "numero": 72,
+      "texto": "Y de la tribu de Issachâr, á Cedes con sus ejidos, á Dobrath con sus ejidos,"
+    },
+    {
+      "numero": 73,
+      "texto": "Y á Ramoth con sus ejidos, y á Anem con sus ejidos;"
+    },
+    {
+      "numero": 74,
+      "texto": "Y de la tribu de Aser, á Masal con sus ejidos, y á Abdón con sus ejidos,"
+    },
+    {
+      "numero": 75,
+      "texto": "Y á Ucoc con sus ejidos, y á Rehob con sus ejidos;"
+    },
+    {
+      "numero": 76,
+      "texto": "Y de la tribu de Nephtalí, á Cedes en Galilea con sus ejidos, y á Ammón con sus ejidos, á Chîriath-jearim con sus ejidos."
+    },
+    {
+      "numero": 77,
+      "texto": "Y á los hijos de Merari que habían quedado, dieron de la tribu de Zabulón á Rimmono con sus ejidos, y á Thabor con sus ejidos;"
+    },
+    {
+      "numero": 78,
+      "texto": "Y de la otra parte del Jordán de Jericó, al oriente del Jordán, dieron, de la tribu de Rubén, á Beser en el desierto con sus ejidos; y á Jasa con sus ejidos,"
+    },
+    {
+      "numero": 79,
+      "texto": "Y á Chêdemoth con sus ejidos, y á Mephaath con sus ejidos;"
+    },
+    {
+      "numero": 80,
+      "texto": "Y de la tribu de Gad, á Ramot en Galaad con sus ejidos, y á Mahanaim con sus ejidos,"
+    },
+    {
+      "numero": 81,
+      "texto": "Y á Hesbón con sus ejidos, y á Jacer con sus ejidos."
+    }
+  ]
+}

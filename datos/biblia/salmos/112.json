@@ -1,0 +1,47 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 112,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Aleluya. BIENAVENTURADO el hombre que teme á Jehová, y en sus mandamientos se deleita en gran manera."
+    },
+    {
+      "numero": 2,
+      "texto": "Su simiente será poderosa en la tierra: la generación de los rectos será bendita."
+    },
+    {
+      "numero": 3,
+      "texto": "Hacienda y riquezas hay en su casa; y su justicia permanece para siempre."
+    },
+    {
+      "numero": 4,
+      "texto": "Resplandeció en las tinieblas luz á los rectos: es clemente, y misericordioso, y justo."
+    },
+    {
+      "numero": 5,
+      "texto": "El hombre de bien tiene misericordia y presta; gobierna sus cosas con juicio."
+    },
+    {
+      "numero": 6,
+      "texto": "Por lo cual no resbalará para siempre: en memoria eterna será el justo."
+    },
+    {
+      "numero": 7,
+      "texto": "De mala fama no tendrá temor: su corazón está apercibido, confiado en Jehová."
+    },
+    {
+      "numero": 8,
+      "texto": "Asentado está su corazón, no temerá, hasta que vea en sus enemigos su deseo."
+    },
+    {
+      "numero": 9,
+      "texto": "Esparce, da á los pobres: su justicia permanece para siempre; su cuerno será ensalzado en gloria."
+    },
+    {
+      "numero": 10,
+      "texto": "Verálo el impío, y se despechará; crujirá los dientes, y se repudrirá: perecerá el deseo de los impíos."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 130,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Cántico gradual. DE los profundos, oh Jehová, á ti clamo."
+    },
+    {
+      "numero": 2,
+      "texto": "Señor, oye mi voz; estén atentos tus oídos á la voz de mi súplica."
+    },
+    {
+      "numero": 3,
+      "texto": "JAH, si mirares á los pecados, ¿quién, oh Señor, podrá mantenerse?"
+    },
+    {
+      "numero": 4,
+      "texto": "Empero hay perdón cerca de ti, para que seas temido."
+    },
+    {
+      "numero": 5,
+      "texto": "Esperé yo á Jehová, esperó mi alma; en su palabra he esperado."
+    },
+    {
+      "numero": 6,
+      "texto": "Mi alma espera á Jehová más que los centinelas á la mañana, más que los vigilantes á la mañana."
+    },
+    {
+      "numero": 7,
+      "texto": "Espere Israel á Jehová; porque en Jehová hay misericordia, y abundante redención con él."
+    },
+    {
+      "numero": 8,
+      "texto": "Y él redimirá á Israel de todos sus pecados."
+    }
+  ]
+}

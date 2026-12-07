@@ -1,0 +1,43 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 137,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "JUNTO á los ríos de Babilonia, allí nos sentábamos, y aun llorábamos, acordándonos de Sión."
+    },
+    {
+      "numero": 2,
+      "texto": "Sobre los sauces en medio de ella colgamos nuestras arpas."
+    },
+    {
+      "numero": 3,
+      "texto": "Y los que allí nos habían llevado cautivos nos pedían que cantásemos, y los que nos habían desolado nos pedían alegría, diciendo:"
+    },
+    {
+      "numero": 4,
+      "texto": "Cantadnos algunos de los himnos de Sión. ¿Cómo cantaremos canción de Jehová en tierra de extraños?"
+    },
+    {
+      "numero": 5,
+      "texto": "Si me olvidare de ti, oh Jerusalem, mi diestra sea olvidada."
+    },
+    {
+      "numero": 6,
+      "texto": "Mi lengua se pegue á mi paladar, si de ti no me acordare; si no ensalzare á Jerusalem como preferente asunto de mi alegría."
+    },
+    {
+      "numero": 7,
+      "texto": "Acuérdate, oh Jehová, de los hijos de Edom en el día de Jerusalem; quienes decían: Arrasadla, arrasadla hasta los cimientos."
+    },
+    {
+      "numero": 8,
+      "texto": "Hija de Babilonia destruída, bienaventurado el que te diere el pago de lo que tú nos hiciste."
+    },
+    {
+      "numero": 9,
+      "texto": "Bienaventurado el que tomará y estrellará tus niños contra las piedras."
+    }
+  ]
+}

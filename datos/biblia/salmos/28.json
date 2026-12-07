@@ -1,0 +1,43 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 28,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David. A TI clamaré, oh Jehová, fortaleza mía: no te desentiendas de mí; porque no sea yo, dejándome tú, semejante á los que descienden al sepulcro."
+    },
+    {
+      "numero": 2,
+      "texto": "Oye la voz de mis ruegos cuando clamo á ti, cuando alzo mis manos hacia el templo de tu santidad."
+    },
+    {
+      "numero": 3,
+      "texto": "No me arrebates á una con los malos, y con los que hacen iniquidad: los cuales hablan paz con sus prójimos, y la maldad está en su corazón."
+    },
+    {
+      "numero": 4,
+      "texto": "Dales conforme á su obra, y conforme á la malicia de sus hechos: dales conforme á la obra de sus manos, dales su paga."
+    },
+    {
+      "numero": 5,
+      "texto": "Porque no atendieron á las obras de Jehová, ni al hecho de sus manos, derribarálos, y no los edificará."
+    },
+    {
+      "numero": 6,
+      "texto": "Bendito Jehová, que oyó la voz de mis ruegos."
+    },
+    {
+      "numero": 7,
+      "texto": "Jehová es mi fortaleza y mi escudo: en él esperó mi corazón, y fuí ayudado; por lo que se gozó mi corazón, y con mi canción le alabaré."
+    },
+    {
+      "numero": 8,
+      "texto": "Jehová es su fuerza, y la fortaleza de las saludes de su ungido."
+    },
+    {
+      "numero": 9,
+      "texto": "Salva á tu pueblo, y bendice á tu heredad; y pastoréalos y ensálzalos para siempre."
+    }
+  ]
+}

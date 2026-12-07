@@ -1,0 +1,271 @@
+{
+  "version": "RV1909",
+  "libro": "Lamentaciones",
+  "capitulo": 3,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "YO soy el hombre que ha visto aflicción en la vara de su enojo."
+    },
+    {
+      "numero": 2,
+      "texto": "Guióme y llevóme en tinieblas, mas no en luz."
+    },
+    {
+      "numero": 3,
+      "texto": "Ciertamente contra mí volvió y revolvió su mano todo el día."
+    },
+    {
+      "numero": 4,
+      "texto": "Hizo envejecer mi carne y mi piel; quebrantó mis huesos."
+    },
+    {
+      "numero": 5,
+      "texto": "Edificó contra mí, y cercóme de tósigo y de trabajo."
+    },
+    {
+      "numero": 6,
+      "texto": "Asentóme en oscuridades, como los ya muertos de mucho tiempo."
+    },
+    {
+      "numero": 7,
+      "texto": "Cercóme por todos lados, y no puedo salir; agravó mis grillos."
+    },
+    {
+      "numero": 8,
+      "texto": "Aun cuando clamé y dí voces, cerro los oídos á mi oración."
+    },
+    {
+      "numero": 9,
+      "texto": "Cercó mis caminos con piedra tajada, torció mis senderos."
+    },
+    {
+      "numero": 10,
+      "texto": "Como oso que acecha fué para mí, como león en escondrijos."
+    },
+    {
+      "numero": 11,
+      "texto": "Torció mis caminos, y depedazóme; tornóme asolado."
+    },
+    {
+      "numero": 12,
+      "texto": "Su arco entesó, y púsome como blanco á la saeta."
+    },
+    {
+      "numero": 13,
+      "texto": "Hizo entrar en mis riñones las saetas de su aljaba."
+    },
+    {
+      "numero": 14,
+      "texto": "Fuí escarnio á todo mi pueblo, canción de ellos todos los días."
+    },
+    {
+      "numero": 15,
+      "texto": "Hartóme de amarguras, embriagóme de ajenjos."
+    },
+    {
+      "numero": 16,
+      "texto": "Quebróme los dientes con cascajo, cubrióme de ceniza."
+    },
+    {
+      "numero": 17,
+      "texto": "Y mi alma se alejó de la paz, olvidéme del bien."
+    },
+    {
+      "numero": 18,
+      "texto": "Y dije: Pereció mi fortaleza, y mi esperanza de Jehová."
+    },
+    {
+      "numero": 19,
+      "texto": "Acuérdate de mi aflicción y de mi abatimiento, del ajenjo y de la hiel."
+    },
+    {
+      "numero": 20,
+      "texto": "Tendrálo aún en memoria mi alma, porque en mí está humillada."
+    },
+    {
+      "numero": 21,
+      "texto": "Esto reduciré á mi corazón, por lo cual esperaré."
+    },
+    {
+      "numero": 22,
+      "texto": "Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias."
+    },
+    {
+      "numero": 23,
+      "texto": "Nuevas son cada mañana; grande es tu fidelidad."
+    },
+    {
+      "numero": 24,
+      "texto": "Mi parte es Jehová, dijo mi alma; por tanto en él esperaré."
+    },
+    {
+      "numero": 25,
+      "texto": "Bueno es Jehová á los que en él esperan, al alma que le buscare."
+    },
+    {
+      "numero": 26,
+      "texto": "Bueno es esperar callando en la salud de Jehová."
+    },
+    {
+      "numero": 27,
+      "texto": "Bueno es al hombre, si llevare el yugo desde su mocedad."
+    },
+    {
+      "numero": 28,
+      "texto": "Sentaráse solo, y callará, porque lo llevó sobre sí."
+    },
+    {
+      "numero": 29,
+      "texto": "Pondrá su boca en el polvo, por si quizá hay esperanza."
+    },
+    {
+      "numero": 30,
+      "texto": "Dará la mejilla al que le hiriere; hartaráse de afrenta."
+    },
+    {
+      "numero": 31,
+      "texto": "Porque el Señor no desechará para siempre:"
+    },
+    {
+      "numero": 32,
+      "texto": "Antes si afligiere, también se compadecerá según la multitud de sus misericordias."
+    },
+    {
+      "numero": 33,
+      "texto": "Porque no aflige ni congoja de su corazón á los hijos de los hombres."
+    },
+    {
+      "numero": 34,
+      "texto": "Desmenuzar bajo de sus pies todos los encarcelados de la tierra,"
+    },
+    {
+      "numero": 35,
+      "texto": "Hacer apartar el derecho del hombre ante la presencia del Altísimo,"
+    },
+    {
+      "numero": 36,
+      "texto": "Trastornar al hombre en su causa, el Señor no lo sabe."
+    },
+    {
+      "numero": 37,
+      "texto": "¿Quién será aquel que diga, que vino algo que el Señor no mandó?"
+    },
+    {
+      "numero": 38,
+      "texto": "¿De la boca del Altísimo no saldrá malo y bueno?"
+    },
+    {
+      "numero": 39,
+      "texto": "¿Por qué murmura el hombre viviente, el hombre en su pecado?"
+    },
+    {
+      "numero": 40,
+      "texto": "Escudriñemos nuestros caminos, y busquemos, y volvámonos á Jehová."
+    },
+    {
+      "numero": 41,
+      "texto": "Levantemos nuestros corazones con las manos á Dios en los cielos."
+    },
+    {
+      "numero": 42,
+      "texto": "Nosotros nos hemos rebelado, y fuimos desleales; tú no perdonaste."
+    },
+    {
+      "numero": 43,
+      "texto": "Desplegaste la ira, y nos perseguiste; mataste, no perdonaste."
+    },
+    {
+      "numero": 44,
+      "texto": "Te cubriste de nube, porque no pasase la oración nuestra."
+    },
+    {
+      "numero": 45,
+      "texto": "Raedura y abominación nos tornaste en medio de los pueblos."
+    },
+    {
+      "numero": 46,
+      "texto": "Todos nuestros enemigos abrieron sobre nosotros su boca."
+    },
+    {
+      "numero": 47,
+      "texto": "Temor y lazo fué para nosotros, asolamiento y quebrantamiento."
+    },
+    {
+      "numero": 48,
+      "texto": "Ríos de aguas echan mis ojos, por el quebrantamiento de la hija de mi pueblo."
+    },
+    {
+      "numero": 49,
+      "texto": "Mis ojos destilan, y no cesan, porque no hay alivio,"
+    },
+    {
+      "numero": 50,
+      "texto": "Hasta que Jehová mire y vea desde los cielos."
+    },
+    {
+      "numero": 51,
+      "texto": "Mis ojos contristaron mi alma, por todas las hijas de mi ciudad."
+    },
+    {
+      "numero": 52,
+      "texto": "Mis enemigos me dieron caza como á ave, sin por qué."
+    },
+    {
+      "numero": 53,
+      "texto": "Ataron mi vida en mazmorra, pusieron piedra sobre mí."
+    },
+    {
+      "numero": 54,
+      "texto": "Aguas de avenida vinieron sobre mi cabeza; yo dije: Muerto soy."
+    },
+    {
+      "numero": 55,
+      "texto": "Invoqué tu nombre, oh Jehová, desde la cárcel profunda."
+    },
+    {
+      "numero": 56,
+      "texto": "Oiste mi voz; no escondas tu oído á mi clamor, para mi respiro."
+    },
+    {
+      "numero": 57,
+      "texto": "Acercástete el día que te invoqué: dijiste: No temas."
+    },
+    {
+      "numero": 58,
+      "texto": "Abogaste, Señor, la causa de mi alma; redimiste mi vida."
+    },
+    {
+      "numero": 59,
+      "texto": "Tú has visto, oh Jehová, mi agravio; defiende mi causa."
+    },
+    {
+      "numero": 60,
+      "texto": "Tú has visto toda su venganza; todos sus pensamientos contra mí."
+    },
+    {
+      "numero": 61,
+      "texto": "Tú has oído el oprobio de ellos, oh Jehová, todas sus maquinaciones contra mí;"
+    },
+    {
+      "numero": 62,
+      "texto": "Los dichos de los que contra mí se levantaron, y su designio contra mí todo el día."
+    },
+    {
+      "numero": 63,
+      "texto": "Su sentarse, y su levantarse mira: yo soy su canción."
+    },
+    {
+      "numero": 64,
+      "texto": "Dales el pago, oh Jehová, según la obra de sus manos."
+    },
+    {
+      "numero": 65,
+      "texto": "Dales ansia de corazón, tu maldición á ellos."
+    },
+    {
+      "numero": 66,
+      "texto": "Persíguelos en tu furor, y quebrántalos de debajo de los cielos, oh Jehová."
+    }
+  ]
+}

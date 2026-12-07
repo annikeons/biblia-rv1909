@@ -1,0 +1,51 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 63,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David, estando en el desierto de Judá. DIOS, Dios mío eres tú: levantaréme á ti de mañana: mi alma tiene sed de ti, mi carne te desea, en tierra de sequedad y transida sin aguas;"
+    },
+    {
+      "numero": 2,
+      "texto": "Para ver tu fortaleza y tu gloria, así como te he mirado en el santuario."
+    },
+    {
+      "numero": 3,
+      "texto": "Porque mejor es tu misericordia que la vida: mis labios te alabarán."
+    },
+    {
+      "numero": 4,
+      "texto": "Así te bendeciré en mi vida: en tu nombre alzaré mis manos."
+    },
+    {
+      "numero": 5,
+      "texto": "Como de meollo y de grosura será saciada mi alma; y con labios de júbilo te alabará mi boca,"
+    },
+    {
+      "numero": 6,
+      "texto": "Cuando me acordaré de ti en mi lecho, cuando meditaré de ti en las velas de la noche."
+    },
+    {
+      "numero": 7,
+      "texto": "Porque has sido mi socorro; y así en la sombra de tus alas me regocijaré."
+    },
+    {
+      "numero": 8,
+      "texto": "Está mi alma apegada á ti: tu diestra me ha sostenido."
+    },
+    {
+      "numero": 9,
+      "texto": "Mas los que para destrucción buscaron mi alma, caerán en los sitios bajos de la tierra."
+    },
+    {
+      "numero": 10,
+      "texto": "Destruiránlos á filo de espada; serán porción de las zorras."
+    },
+    {
+      "numero": 11,
+      "texto": "Empero el rey se alegrará en Dios; será alabado cualquiera que por él jura: porque la boca de los que hablan mentira, será cerrada."
+    }
+  ]
+}

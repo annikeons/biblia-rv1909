@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 138,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David. ALABARTE he con todo mi corazón: delante de los dioses te cantaré salmos."
+    },
+    {
+      "numero": 2,
+      "texto": "Encorvaréme al templo de tu santuario, y alabaré tu nombre por tu misericordia y tu verdad: porque has hecho magnífico tu nombre, y tu dicho sobre todas las cosas."
+    },
+    {
+      "numero": 3,
+      "texto": "En el día que clamé, me respondiste; esforzásteme con fortaleza en mi alma."
+    },
+    {
+      "numero": 4,
+      "texto": "Confesarte han, oh Jehová, todos los reyes de la tierra, cuando habrán oído los dichos de tu boca."
+    },
+    {
+      "numero": 5,
+      "texto": "Y cantarán de los caminos de Jehová: que la gloria de Jehová es grande."
+    },
+    {
+      "numero": 6,
+      "texto": "Porque el alto Jehová atiende al humilde; mas al altivo mira de lejos."
+    },
+    {
+      "numero": 7,
+      "texto": "Si anduviere yo en medio de la angustia, tú me vivificarás: contra la ira de mis enemigos extenderás tu mano, y salvaráme tu diestra."
+    },
+    {
+      "numero": 8,
+      "texto": "Jehová cumplirá por mí: tu misericordia, oh Jehová, es para siempre; no dejarás la obra de tus manos."
+    }
+  ]
+}

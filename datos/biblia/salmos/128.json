@@ -1,0 +1,31 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 128,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Cántico gradual. BIENAVENTURADO todo aquel que teme á Jehová, que anda en sus caminos."
+    },
+    {
+      "numero": 2,
+      "texto": "Cuando comieres el trabajo de tus manos, bienaventurado tú, y tendrás bien."
+    },
+    {
+      "numero": 3,
+      "texto": "Tu mujer será como parra que lleva fruto á los lados de tu casa; tus hijos como plantas de olivas alrededor de tu mesa."
+    },
+    {
+      "numero": 4,
+      "texto": "He aquí que así será bendito el hombre que teme á Jehová."
+    },
+    {
+      "numero": 5,
+      "texto": "Bendígate Jehová desde Sión, y veas el bien de Jerusalem todos los días de tu vida."
+    },
+    {
+      "numero": 6,
+      "texto": "Y veas los hijos de tus hijos, y la paz sobre Israel."
+    }
+  ]
+}

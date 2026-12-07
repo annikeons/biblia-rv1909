@@ -1,0 +1,27 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 93,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "JEHOVÁ reina, vistióse de magnificencia, vistióse Jehová, ciñóse de fortaleza; afirmó también el mundo, que no se moverá."
+    },
+    {
+      "numero": 2,
+      "texto": "Firme es tu trono desde entonces: tú eres eternalmente."
+    },
+    {
+      "numero": 3,
+      "texto": "Alzaron los ríos, oh Jehová, alzaron los ríos su sonido; alzaron los ríos sus ondas."
+    },
+    {
+      "numero": 4,
+      "texto": "Jehová en las alturas es más poderoso que el estruendo de las muchas aguas, más que las recias ondas de la mar."
+    },
+    {
+      "numero": 5,
+      "texto": "Tus testimonios son muy firmes: la santidad conviene á tu casa, oh Jehová, por los siglos y para siempre."
+    }
+  ]
+}

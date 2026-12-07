@@ -1,0 +1,35 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 87,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "A los hijos de Coré: Salmo: Canción. SU cimiento es en montes de santidad."
+    },
+    {
+      "numero": 2,
+      "texto": "Ama Jehová las puertas de Sión más que todas las moradas de Jacob."
+    },
+    {
+      "numero": 3,
+      "texto": "Cosas ilustres son dichas de ti, ciudad de Dios. (Selah.)"
+    },
+    {
+      "numero": 4,
+      "texto": "Yo me acordaré de Rahab y de Babilonia entre los que me conocen: he aquí Palestina, y Tiro, con Etiopía: éste nació allá."
+    },
+    {
+      "numero": 5,
+      "texto": "Y de Sión se dirá: Este y aquél han nacido en ella; y fortificarála el mismo Altísimo."
+    },
+    {
+      "numero": 6,
+      "texto": "Jehová contará cuando se escribieren los pueblos: Este nació allí. (Selah.)"
+    },
+    {
+      "numero": 7,
+      "texto": "Y cantores y tañedores en ella dirán: Todas mis fuentes estarán en ti."
+    }
+  ]
+}

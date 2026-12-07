@@ -1,0 +1,31 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 13,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Al Músico principal: Salmo de David. ¿HASTA cuándo, Jehová? ¿me olvidarás para siempre? ¿hasta cuándo esconderás tu rostro de mí?"
+    },
+    {
+      "numero": 2,
+      "texto": "¿Hasta cuándo pondré consejos en mi alma, con ansiedad en mi corazón cada día? ¿Hasta cuándo será enaltecido mi enemigo sobre mí?"
+    },
+    {
+      "numero": 3,
+      "texto": "Mira, óyeme, Jehová Dios mío: alumbra mis ojos, porque no duerma en muerte;"
+    },
+    {
+      "numero": 4,
+      "texto": "Porque no diga mi enemigo, Vencílo: mis enemigos se alegrarán, si yo resbalare."
+    },
+    {
+      "numero": 5,
+      "texto": "Mas yo en tu misericordia he confiado: alegraráse mi corazón en tu salud."
+    },
+    {
+      "numero": 6,
+      "texto": "Cantaré á Jehová, porque me ha hecho bien."
+    }
+  ]
+}

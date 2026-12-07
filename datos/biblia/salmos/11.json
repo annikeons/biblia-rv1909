@@ -1,0 +1,35 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 11,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Al Músico principal: Salmo de David. EN Jehová he confiado; ¿cómo decís á mi alma: Escapa al monte cual ave?"
+    },
+    {
+      "numero": 2,
+      "texto": "Porque he aquí, los malos flecharon el arco, apercibieron sus saetas sobre la cuerda, para asaetear en oculto á los rectos de corazón."
+    },
+    {
+      "numero": 3,
+      "texto": "Si fueren destruídos los fundamentos, ¿qué ha de hacer el justo?"
+    },
+    {
+      "numero": 4,
+      "texto": "Jehová en el templo de su santidad: la silla de Jehová está en el cielo: sus ojos ven, sus párpados examinan á los hijos de los hombres."
+    },
+    {
+      "numero": 5,
+      "texto": "Jehová prueba al justo; empero al malo y al que ama la violencia, su alma aborrece."
+    },
+    {
+      "numero": 6,
+      "texto": "Sobre los malos lloverá lazos; fuego y azufre, con vientos de torbellinos, será la porción del cáliz de ellos."
+    },
+    {
+      "numero": 7,
+      "texto": "Porque el justo Jehová ama la justicia: al recto mirará su rostro."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "version": "RV1909",
+  "libro": "1 Crónicas",
+  "capitulo": 1,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "ADAM, Seth, Enos,"
+    },
+    {
+      "numero": 2,
+      "texto": "Cainán, Mahalaleel, Jared,"
+    },
+    {
+      "numero": 3,
+      "texto": "Enoch, Mathusalem, Lamech,"
+    },
+    {
+      "numero": 4,
+      "texto": "Noé, Sem, Châm, y Japhet."
+    },
+    {
+      "numero": 5,
+      "texto": "Los hijos de Japhet: Gomer, Magog, Dadai, Javán, Tubal, Mesec, y Thiras."
+    },
+    {
+      "numero": 6,
+      "texto": "Los hijos de Gomer: Askenaz, Riphath, y Thogorma."
+    },
+    {
+      "numero": 7,
+      "texto": "Los hijos de Javán: Elisa, Tharsis, Chîthim, y Dodanim."
+    },
+    {
+      "numero": 8,
+      "texto": "Los hijos de Châm: Chûs, Misraim, Phuth, y Canaán."
+    },
+    {
+      "numero": 9,
+      "texto": "Los hijos de Chûs: Seba, Havila, Sabtha, Raema, y Sabtechâ. Y los hijos de Raema: Seba y Dedán."
+    },
+    {
+      "numero": 10,
+      "texto": "Chûs engendró á Nimrod: éste comenzó á ser poderoso en la tierra."
+    },
+    {
+      "numero": 11,
+      "texto": "Misram engendró á Ludim, Ananim, Laabim, Nephtuim,"
+    },
+    {
+      "numero": 12,
+      "texto": "Phetrusim y Casluim: de éstos salieron los Filisteos, y los Caphtoreos."
+    },
+    {
+      "numero": 13,
+      "texto": "Canaán engendró á Sidón, su primogénito;"
+    },
+    {
+      "numero": 14,
+      "texto": "Y al Hetheo, y al Jebuseo, y al Amorrheo, y al Gergeseo;"
+    },
+    {
+      "numero": 15,
+      "texto": "Y al Heveo, y al Araceo, y al Sineo;"
+    },
+    {
+      "numero": 16,
+      "texto": "Al Aradeo, y al Samareo, y al Hamatheo."
+    },
+    {
+      "numero": 17,
+      "texto": "Los hijos de Sem: Elam, Assur, Arphaxad, Lud, Aram, Hus, Hul, Gether, y Mesec."
+    },
+    {
+      "numero": 18,
+      "texto": "Arphaxad engendró á Sela, y Sela engendró á Heber."
+    },
+    {
+      "numero": 19,
+      "texto": "Y á Heber nacieron dos hijos: el nombre del uno fué Peleg, por cuanto en sus días fué dividida la tierra; y el nombre de su hermano fué Joctán."
+    },
+    {
+      "numero": 20,
+      "texto": "Y Joctán engendró á Elmodad, Seleph, Asarmaveth, y Jera,"
+    },
+    {
+      "numero": 21,
+      "texto": "A Adoram también, á Uzal, Dicla,"
+    },
+    {
+      "numero": 22,
+      "texto": "Hebal, Abimael, Seba,"
+    },
+    {
+      "numero": 23,
+      "texto": "Ophir, Havila, y Jobab: todos hijos de Joctán."
+    },
+    {
+      "numero": 24,
+      "texto": "Sem, Arphaxad, Sela,"
+    },
+    {
+      "numero": 25,
+      "texto": "Heber, Peleg, Reu,"
+    },
+    {
+      "numero": 26,
+      "texto": "Serug, Nachôr, Thare,"
+    },
+    {
+      "numero": 27,
+      "texto": "Y Abram, el cual es Abraham."
+    },
+    {
+      "numero": 28,
+      "texto": "Los hijos de Abraham: Isaac é Ismael."
+    },
+    {
+      "numero": 29,
+      "texto": "Y estas son sus descendencias: el primogénito de Ismael, Nabajoth; después Cedar, Adbeel, Misam,"
+    },
+    {
+      "numero": 30,
+      "texto": "Misma, Duma, Maasa, Hadad, Thema, Jetur, Naphis, y Cedma. Estos son los hijos de Ismael."
+    },
+    {
+      "numero": 31,
+      "texto": "Y Cethura, concubina de Abraham, parió á Zimram, Jocsán, Medán, Madián, Isbac, y á Súa."
+    },
+    {
+      "numero": 32,
+      "texto": "Los hijos de Jobsán: Seba y Dedán."
+    },
+    {
+      "numero": 33,
+      "texto": "Los hijos de Madián: Epha, Epher, Henoch, Abida, y Eldaa; todos estos fueron hijos de Cethura."
+    },
+    {
+      "numero": 34,
+      "texto": "Y Abraham engendró á Isaac: y los hijos de Isaac fueron Esaú é Israel."
+    },
+    {
+      "numero": 35,
+      "texto": "Los hijos de Esaú: Eliphas, Rehuel, Jeus, Jalam, y Cora."
+    },
+    {
+      "numero": 36,
+      "texto": "Los hijos de Eliphas: Themán, Omar, Sephi, Hatham, Chênas, Timna, y Amalec."
+    },
+    {
+      "numero": 37,
+      "texto": "Los hijos de Rehuel: Nahath, Zera, Samma, y Mizza."
+    },
+    {
+      "numero": 38,
+      "texto": "Los hijos de Seir: Lotán, Sobal, Sibeón, Ana, Disón, Eser, y Disán."
+    },
+    {
+      "numero": 39,
+      "texto": "Los hijos de Lotán: Hori, y Homam: y Timna fué hermana de Lotán."
+    },
+    {
+      "numero": 40,
+      "texto": "Los hijos de Sobal: Alian, Manahach, Ebal, Sephi y Oman. Los hijos de Sibehom: Aia y Ana."
+    },
+    {
+      "numero": 41,
+      "texto": "Disón fué hijo de Ana: y los hijos de Disón; Hamrán, Hesbán, Ithran y Chêrán."
+    },
+    {
+      "numero": 42,
+      "texto": "Los hijos de Eser: Bilham, Zaaván, y Jaacán. Los hijos de Disán: Hus y Arán."
+    },
+    {
+      "numero": 43,
+      "texto": "Y estos son los reyes que reinaron en la tierra de Edom, antes que reinase rey sobre los hijos de Israel: Belah, hijo de Beor; y el nombre de su ciudad fué Dinaba."
+    },
+    {
+      "numero": 44,
+      "texto": "Y muerto Belah, reinó en su lugar Jobab hijo de Zera, de Bosra."
+    },
+    {
+      "numero": 45,
+      "texto": "Y muerto Jobab, reinó en su lugar Husam, de la tierra de los Themanos."
+    },
+    {
+      "numero": 46,
+      "texto": "Muerto Husam, reinó en su lugar Adad hijo de Bedad, el cual hirió á Madián en la campaña de Moab: y el nombre de su ciudad fué Avith."
+    },
+    {
+      "numero": 47,
+      "texto": "Muerto Adad, reinó en su lugar Samla, de Masreca."
+    },
+    {
+      "numero": 48,
+      "texto": "Muerto también Samla, reinó en su lugar Saúl de Rehoboth, que está junto al río."
+    },
+    {
+      "numero": 49,
+      "texto": "Y muerto Saúl, reinó en su lugar Baal-hanán hijo de Achbor."
+    },
+    {
+      "numero": 50,
+      "texto": "Y muerto Baal-hanán, reinó en su lugar Adad, el nombre de cuya ciudad fué Pai; y el nombre de su mujer Meetabel, hija de Matred, y ésta de Mezaab."
+    },
+    {
+      "numero": 51,
+      "texto": "Muerto Adad, sucedieron los duques en Edom: el duque Timna, el duque Alia, el duque Jetheth,"
+    },
+    {
+      "numero": 52,
+      "texto": "El duque Oholibama, el duque Ela, el duque Phinón,"
+    },
+    {
+      "numero": 53,
+      "texto": "El duque Chênaz, el duque Themán, el duque Mibzar,"
+    },
+    {
+      "numero": 54,
+      "texto": "El duque Magdiel, el duque Iram. Estos fueron los duques de Edom."
+    }
+  ]
+}

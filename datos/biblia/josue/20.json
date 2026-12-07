@@ -1,0 +1,43 @@
+{
+  "version": "RV1909",
+  "libro": "Josué",
+  "capitulo": 20,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Y HABLÓ Jehová á Josué, diciendo:"
+    },
+    {
+      "numero": 2,
+      "texto": "Habla á los hijos de Israel, diciendo: Señalaos las ciudades de refugio, de las cuales yo os hablé por Moisés;"
+    },
+    {
+      "numero": 3,
+      "texto": "Para que se acoja allí el homicida que matare á alguno por yerro y no á sabiendas; que os sean por acogimiento del cercano del muerto."
+    },
+    {
+      "numero": 4,
+      "texto": "Y el que se acogiere á alguna de aquellas ciudades, presentaráse á la puerta de la ciudad, y dirá sus causas, oyéndolo los ancianos de aquella ciudad: y ellos le recibirán consigo dentro de la ciudad, y le darán lugar que habite con ellos."
+    },
+    {
+      "numero": 5,
+      "texto": "Y cuando el cercano del muerto le siguiere, no entregarán en su mano al homicida, por cuanto hirió á su prójimo por yerro, ni tuvo con él antes enemistad."
+    },
+    {
+      "numero": 6,
+      "texto": "Y quedará en aquella ciudad hasta que parezca en juicio delante del ayuntamiento, hasta la muerte del gran sacerdote que fuere en aquel tiempo: entonces el homicida tornará y vendrá á su ciudad y á su casa y á la ciudad de donde huyó."
+    },
+    {
+      "numero": 7,
+      "texto": "Entonces señalaron á Cedes en Galilea, en el monte de Nephtalí, y á Sichêm en el monte de Ephraim, y á Chîriath-arba, que es Hebrón, en el monte de Judá."
+    },
+    {
+      "numero": 8,
+      "texto": "Y de la otra parte del Jordán de Jericó, al oriente, señalaron á Beser en el desierto, en la llanura de la tribu de Rubén, y á Ramoth en Galaad de la tribu de Gad, y á Gaulón en Basán de la tribu de Manasés."
+    },
+    {
+      "numero": 9,
+      "texto": "Estas fueron las ciudades señaladas para todos los hijos de Israel, y para el extranjero que morase entre ellos, para que se acogiese á ellas cualquiera que hiriese hombre por yerro, y no muriese por mano del cercano del muerto, hasta que compareciese delante del ayuntamiento."
+    }
+  ]
+}

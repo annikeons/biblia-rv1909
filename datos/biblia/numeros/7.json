@@ -1,0 +1,363 @@
+{
+  "version": "RV1909",
+  "libro": "Números",
+  "capitulo": 7,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Y ACONTECIÓ, que cuando Moisés hubo acabado de levantar el tabernáculo, y ungídolo y santificádolo, con todos sus vasos; y asimismo ungido y santificado el altar, con todos sus vasos;"
+    },
+    {
+      "numero": 2,
+      "texto": "Entonces los príncipes de Israel, las cabezas de las casas de sus padres, los cuales eran los príncipes de las tribus, que estaban sobre los contados, ofrecieron;"
+    },
+    {
+      "numero": 3,
+      "texto": "Y trajeron sus ofrendas delante de Jehová, seis carros cubiertos, y doce bueyes; por cada dos príncipes un carro, y cada uno un buey; lo cual ofrecieron delante del tabernáculo."
+    },
+    {
+      "numero": 4,
+      "texto": "Y Jehová habló á Moisés, diciendo:"
+    },
+    {
+      "numero": 5,
+      "texto": "Tómalo de ellos, y será para el servicio del tabernáculo del testimonio: y lo darás á los Levitas, á cada uno conforme á su ministerio."
+    },
+    {
+      "numero": 6,
+      "texto": "Entonces Moisés recibió los carros y los bueyes, y diólos á los Levitas."
+    },
+    {
+      "numero": 7,
+      "texto": "Dos carros y cuatro bueyes, dió á los hijos de Gersón, conforme á su ministerio;"
+    },
+    {
+      "numero": 8,
+      "texto": "Y á los hijos de Merari dió los cuatro carros y ocho bueyes, conforme á su ministerio, bajo la mano de Ithamar, hijo de Aarón el sacerdote."
+    },
+    {
+      "numero": 9,
+      "texto": "Y á los hijos de Coath no dió; porque llevaban sobre sí en los hombros el servicio del santuario."
+    },
+    {
+      "numero": 10,
+      "texto": "Y ofrecieron los príncipes á la dedicación del altar el día que fué ungido, ofrecieron los príncipes su ofrenda delante del altar."
+    },
+    {
+      "numero": 11,
+      "texto": "Y Jehová dijo á Moisés: Ofrecerán su ofrenda, un príncipe un día, y otro príncipe otro día, á la dedicación del altar."
+    },
+    {
+      "numero": 12,
+      "texto": "Y el que ofreció su ofrenda el primer día fué Naasón hijo de Aminadab, de la tribu de Judá."
+    },
+    {
+      "numero": 13,
+      "texto": "Y fué su ofrenda un plato de plata de peso de ciento y treinta siclos, y un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 14,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 15,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 16,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 17,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Naasón, hijo de Aminadab."
+    },
+    {
+      "numero": 18,
+      "texto": "El segundo día ofreció Nathanael hijo de Suar, príncipe de Issachâr."
+    },
+    {
+      "numero": 19,
+      "texto": "Ofreció por su ofrenda un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 20,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 21,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 22,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 23,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Nathanael, hijo de Suar."
+    },
+    {
+      "numero": 24,
+      "texto": "El tercer día, Eliab hijo de Helón, príncipe de los hijos de Zabulón:"
+    },
+    {
+      "numero": 25,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 26,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 27,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 28,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 29,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Eliab, hijo de Helón."
+    },
+    {
+      "numero": 30,
+      "texto": "El cuarto día, Elisur hijo de Sedeur, príncipe de los hijos de Rubén:"
+    },
+    {
+      "numero": 31,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 32,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 33,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 34,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 35,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Elisur, hijo de Sedeur."
+    },
+    {
+      "numero": 36,
+      "texto": "El quinto día, Selumiel hijo de Zurisaddai, príncipe de los hijos de Simeón:"
+    },
+    {
+      "numero": 37,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 38,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 39,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 40,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 41,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Selumiel, hijo de Zurisaddai."
+    },
+    {
+      "numero": 42,
+      "texto": "El sexto día, Eliasaph hijo de Dehuel, príncipe de los hijos de Gad:"
+    },
+    {
+      "numero": 43,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 44,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 45,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 46,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 47,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Eliasaph, hijo de Dehuel."
+    },
+    {
+      "numero": 48,
+      "texto": "El séptimo día, el príncipe de los hijos de Ephraim, Elisama hijo de Ammiud:"
+    },
+    {
+      "numero": 49,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 50,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 51,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 52,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 53,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Elisama, hijo de Ammiud."
+    },
+    {
+      "numero": 54,
+      "texto": "El octavo día, el príncipe de los hijos de Manasés, Gamaliel hijo de Pedasur:"
+    },
+    {
+      "numero": 55,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 56,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 57,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 58,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 59,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Gamaliel, hijo de Pedasur."
+    },
+    {
+      "numero": 60,
+      "texto": "El noveno día, el príncipe de los hijos de Benjamín, Abidán hijo de Gedeón:"
+    },
+    {
+      "numero": 61,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 62,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 63,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 64,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 65,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Abidán, hijo de Gedeón."
+    },
+    {
+      "numero": 66,
+      "texto": "El décimo día, el príncipe de los hijos de Dan, Ahiezer hijo de Ammisaddai:"
+    },
+    {
+      "numero": 67,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 68,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 69,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 70,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 71,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Ahiezer, hijo de Ammisaddai."
+    },
+    {
+      "numero": 72,
+      "texto": "El undécimo día, el príncipe de los hijos de Aser, Pagiel hijo de Ocrán:"
+    },
+    {
+      "numero": 73,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 74,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 75,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 76,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 77,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Pagiel, hijo de Ocrán."
+    },
+    {
+      "numero": 78,
+      "texto": "El duodécimo día, el príncipe de los hijos de Nephtalí, Ahira hijo de Enán:"
+    },
+    {
+      "numero": 79,
+      "texto": "Y su ofrenda, un plato de plata de ciento y treinta siclos de peso, un jarro de plata de setenta siclos, al siclo del santuario; ambos llenos de flor de harina amasada con aceite para presente;"
+    },
+    {
+      "numero": 80,
+      "texto": "Una cuchara de oro de diez siclos, llena de perfume;"
+    },
+    {
+      "numero": 81,
+      "texto": "Un becerro, un carnero, un cordero de un año para holocausto;"
+    },
+    {
+      "numero": 82,
+      "texto": "Un macho cabrío para expiación;"
+    },
+    {
+      "numero": 83,
+      "texto": "Y para sacrificio de paces, dos bueyes, cinco carneros, cinco machos de cabrío, cinco corderos de un año. Esta fué la ofrenda de Ahira, hijo de Enán."
+    },
+    {
+      "numero": 84,
+      "texto": "Esta fué la dedicación del altar, el día que fué ungido, por los príncipes de Israel: doce platos de plata, doce jarros de plata, doce cucharas de oro."
+    },
+    {
+      "numero": 85,
+      "texto": "Cada plato de ciento y treinta siclos, cada jarro de setenta: toda la plata de los vasos, dos mil y cuatrocientos siclos, al siclo del santuario."
+    },
+    {
+      "numero": 86,
+      "texto": "Las doce cucharas de oro llenas de perfume, de diez siclos cada cuchara, al siclo del santuario: todo el oro de las cucharas, ciento y veinte siclos."
+    },
+    {
+      "numero": 87,
+      "texto": "Todos los bueyes para holocausto, doce becerros; doce los carneros, doce los corderos de un año, con su presente: y doce los machos de cabrío, para expiación."
+    },
+    {
+      "numero": 88,
+      "texto": "Y todos los bueyes del sacrificio de las paces veinte y cuatro novillos, sesenta los carneros, sesenta los machos de cabrío, sesenta los corderos de un año. Esta fué la dedicación del altar, después que fué ungido."
+    },
+    {
+      "numero": 89,
+      "texto": "Y cuando entraba Moisés en el tabernáculo del testimonio, para hablar con El, oía la Voz que le hablaba de encima de la cubierta que estaba sobre el arca del testimonio, de entre los dos querubines: y hablaba con él."
+    }
+  ]
+}

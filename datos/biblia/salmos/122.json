@@ -1,0 +1,43 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 122,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Cántico gradual: de David. YO me alegré con los que me decían: A la casa de Jehová iremos."
+    },
+    {
+      "numero": 2,
+      "texto": "Nuestros pies estuvieron en tus puertas, oh Jerusalem;"
+    },
+    {
+      "numero": 3,
+      "texto": "Jerusalem, que se ha edificado como una ciudad que está bien unida entre sí."
+    },
+    {
+      "numero": 4,
+      "texto": "Y allá subieron las tribus, las tribus de JAH, conforme al testimonio dado á Israel, para alabar el nombre de Jehová."
+    },
+    {
+      "numero": 5,
+      "texto": "Porque allá están las sillas del juicio, las sillas de la casa de David."
+    },
+    {
+      "numero": 6,
+      "texto": "Pedid la paz de Jerusalem: sean prosperados los que te aman."
+    },
+    {
+      "numero": 7,
+      "texto": "Haya paz en tu antemuro, y descanso en tus palacios."
+    },
+    {
+      "numero": 8,
+      "texto": "Por amor de mis hermanos y mis compañeros hablaré ahora paz de ti."
+    },
+    {
+      "numero": 9,
+      "texto": "A causa de la casa de Jehová nuestro Dios, buscaré bien para ti."
+    }
+  ]
+}

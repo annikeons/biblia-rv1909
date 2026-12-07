@@ -1,0 +1,35 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 142,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Masquil de David: Oración que hizo cuando estaba en la cueva. CON mi voz clamaré á Jehová, con mi voz pediré á Jehová misericordia."
+    },
+    {
+      "numero": 2,
+      "texto": "Delante de él derramaré mi querella; delante de él denunciaré mi angustia."
+    },
+    {
+      "numero": 3,
+      "texto": "Cuando mi espíritu se angustiaba dentro de mí, tú conociste mi senda. En el camino en que andaba, me escondieron lazo."
+    },
+    {
+      "numero": 4,
+      "texto": "Miraba á la mano derecha, y observaba; mas no había quien me conociese; no tuve refugio, no había quien volviese por mi vida."
+    },
+    {
+      "numero": 5,
+      "texto": "Clamé á ti, oh Jehová, dije: Tú eres mi esperanza, y mi porción en la tierra de los vivientes."
+    },
+    {
+      "numero": 6,
+      "texto": "Escucha mi clamor, que estoy muy afligido; líbrame de los que me persiguen, porque son más fuertes que yo."
+    },
+    {
+      "numero": 7,
+      "texto": "Saca mi alma de la cárcel para que alabe tu nombre: Me rodearán los justos, porque tú me serás propicio."
+    }
+  ]
+}

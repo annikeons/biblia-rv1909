@@ -1,0 +1,43 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 98,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo. CANTAD á Jehová canción nueva; porque ha hecho maravillas: su diestra lo ha salvado, y su santo brazo."
+    },
+    {
+      "numero": 2,
+      "texto": "Jehová ha hecho notoria su salud: en ojos de las gentes ha descubierto su justicia."
+    },
+    {
+      "numero": 3,
+      "texto": "Hase acordado de su misericordia y de su verdad para con la casa de Israel: todos los términos de la tierra han visto la salud de nuestro Dios."
+    },
+    {
+      "numero": 4,
+      "texto": "Cantad alegres á Jehová, toda la tierra; levantad la voz, y aplaudid, y salmead."
+    },
+    {
+      "numero": 5,
+      "texto": "Salmead á Jehová con arpa; con arpa y voz de cántico."
+    },
+    {
+      "numero": 6,
+      "texto": "Aclamad con trompetas y sonidos de bocina delante del rey Jehová."
+    },
+    {
+      "numero": 7,
+      "texto": "Brame la mar y su plenitud; el mundo y los que en él habitan;"
+    },
+    {
+      "numero": 8,
+      "texto": "Los ríos batan las manos; los montes todos hagan regocijo,"
+    },
+    {
+      "numero": 9,
+      "texto": "Delante de Jehová; porque vino á juzgar la tierra: juzgará al mundo con justicia, y á los pueblos con rectitud."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": "RV1909",
+  "libro": "Isaías",
+  "capitulo": 12,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Y DIRÁS en aquel día: Cantaré á ti, oh Jehová: pues aunque te enojaste contra mí, tu furor se apartó, y me has consolado."
+    },
+    {
+      "numero": 2,
+      "texto": "He aquí Dios es salud mía; aseguraréme, y no temeré; porque mi fortaleza y mi canción es JAH Jehová, el cual ha sido salud para mí."
+    },
+    {
+      "numero": 3,
+      "texto": "Sacaréis aguas con gozo de las fuentes de la salud."
+    },
+    {
+      "numero": 4,
+      "texto": "Y diréis en aquel día: Cantad á Jehová, aclamad su nombre, haced célebres en los pueblos sus obras, recordad que su nombre es engrandecido."
+    },
+    {
+      "numero": 5,
+      "texto": "Cantad salmos á Jehová; porque ha hecho cosas magníficas: sea sabido esto por toda la tierra."
+    },
+    {
+      "numero": 6,
+      "texto": "Regocíjate y canta, oh moradora de Sión: porque grande es en medio de ti el Santo de Israel."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 3,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David, cuando huía de delante de Absalom su hijo. ¡OH Jehová, cuánto se han multiplicado mis enemigos! muchos se levantan contra mí."
+    },
+    {
+      "numero": 2,
+      "texto": "Muchos dicen de mi vida: No hay para él salud en Dios. (Selah.)"
+    },
+    {
+      "numero": 3,
+      "texto": "Mas tú, Jehová, eres escudo alrededor de mí: mi gloria, y el que ensalza mi cabeza."
+    },
+    {
+      "numero": 4,
+      "texto": "Con mi voz clamé á Jehová, y él me respondió desde el monte de su santidad. (Selah.)"
+    },
+    {
+      "numero": 5,
+      "texto": "Yo me acosté, y dormí, y desperté; porque Jehová me sostuvo."
+    },
+    {
+      "numero": 6,
+      "texto": "No temeré de diez millares de pueblos, que pusieren cerco contra mí."
+    },
+    {
+      "numero": 7,
+      "texto": "Levántate, Jehová; sálvame, Dios mío: porque tú heriste á todos mis enemigos en la quijada; los dientes de los malos quebrantaste."
+    },
+    {
+      "numero": 8,
+      "texto": "De Jehová es la salud: sobre tu pueblo será tu bendición. (Selah.)"
+    }
+  ]
+}

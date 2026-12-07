@@ -1,0 +1,279 @@
+{
+  "version": "RV1909",
+  "libro": "Deuteronomio",
+  "capitulo": 28,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Y SERÁ que, si oyeres diligente la voz de Jehová tu Dios, para guardar, para poner por obra todos sus mandamientos que yo te prescribo hoy, también Jehová tu Dios te pondrá alto sobre todas las gentes de la tierra;"
+    },
+    {
+      "numero": 2,
+      "texto": "Y vendrán sobre ti todas estas bendiciones, y te alcanzarán, cuando oyeres la voz de Jehová tu Dios."
+    },
+    {
+      "numero": 3,
+      "texto": "Bendito serás tú en la ciudad, y bendito tú en el campo."
+    },
+    {
+      "numero": 4,
+      "texto": "Bendito el fruto de tu vientre, y el fruto de tu bestia, la cría de tus vacas, y los rebaños de tus ovejas."
+    },
+    {
+      "numero": 5,
+      "texto": "Bendito tu canastillo y tus sobras."
+    },
+    {
+      "numero": 6,
+      "texto": "Bendito serás en tu entrar, y bendito en tu salir."
+    },
+    {
+      "numero": 7,
+      "texto": "Pondrá Jehová á tus enemigos que se levantaren contra ti, de rota batida delante de ti: por un camino saldrán á ti, por siete caminos huirán delante de ti."
+    },
+    {
+      "numero": 8,
+      "texto": "Enviará Jehová contigo la bendición en tus graneros, y en todo aquello en que pusieres tu mano; y te bendecirá en la tierra que Jehová tu Dios te da."
+    },
+    {
+      "numero": 9,
+      "texto": "Confirmarte ha Jehová por pueblo suyo santo, como te ha jurado, cuando guardares los mandamientos de Jehová tu Dios, y anduvieres en sus caminos."
+    },
+    {
+      "numero": 10,
+      "texto": "Y verán todos los pueblos de la tierra que el nombre de Jehová es llamado sobre ti, y te temerán."
+    },
+    {
+      "numero": 11,
+      "texto": "Y te hará Jehová sobreabundar en bienes, en el fruto de tu vientre, y en el fruto de tu bestia, y en el fruto de tu tierra, en el país que juró Jehová á tus padres que te había de dar."
+    },
+    {
+      "numero": 12,
+      "texto": "Abrirte ha Jehová su buen depósito, el cielo, para dar lluvia á tu tierra en su tiempo, y para bendecir toda obra de tus manos. Y prestarás á muchas gentes, y tú no tomarás emprestado."
+    },
+    {
+      "numero": 13,
+      "texto": "Y te pondrá Jehová por cabeza, y no por cola: y estarás encima solamente, y no estarás debajo; cuando obedecieres á los mandamientos de Jehová tu Dios, que yo te ordeno hoy, para que los guardes y cumplas."
+    },
+    {
+      "numero": 14,
+      "texto": "Y no te apartes de todas las palabras que yo os mando hoy, ni á diestra ni á siniestra, para ir tras dioses ajenos para servirles."
+    },
+    {
+      "numero": 15,
+      "texto": "Y será, si no oyeres la voz de Jehová tu Dios, para cuidar de poner por obra todos sus mandamientos y sus estatutos, que yo te intimo hoy, que vendrán sobre ti todas estas maldiciones, y te alcanzarán."
+    },
+    {
+      "numero": 16,
+      "texto": "Maldito serás tu en la ciudad, y maldito en el campo."
+    },
+    {
+      "numero": 17,
+      "texto": "Maldito tu canastillo, y tus sobras."
+    },
+    {
+      "numero": 18,
+      "texto": "Maldito el fruto de tu vientre, y el fruto de tu tierra, y la cría de tus vacas, y los rebaños de tus ovejas."
+    },
+    {
+      "numero": 19,
+      "texto": "Maldito serás en tu entrar, y maldito en tu salir."
+    },
+    {
+      "numero": 20,
+      "texto": "Y Jehová enviará contra ti la maldición, quebranto y asombro en todo cuanto pusieres mano é hicieres, hasta que seas destruído, y perezcas presto á causa de la maldad de tus obras, por las cuales me habrás dejado."
+    },
+    {
+      "numero": 21,
+      "texto": "Jehová hará que se te pegue mortandad, hasta que te consuma de la tierra á la cual entras para poseerla."
+    },
+    {
+      "numero": 22,
+      "texto": "Jehová te herirá de tisis, y de fiebre, y de ardor, y de calor, y de cuchillo, y de calamidad repentina, y con añublo; y perseguirte han hasta que perezcas."
+    },
+    {
+      "numero": 23,
+      "texto": "Y tus cielos que están sobre tu cabeza, serán de metal; y la tierra que está debajo de ti, de hierro."
+    },
+    {
+      "numero": 24,
+      "texto": "Dará Jehová por lluvia á tu tierra polvo y ceniza: de los cielos descenderán sobre ti hasta que perezcas."
+    },
+    {
+      "numero": 25,
+      "texto": "Jehová te entregará herido delante de tus enemigos: por un camino saldrás á ellos, y por siete caminos huirás delante de ellos: y serás sacudido á todos los reinos de la tierra."
+    },
+    {
+      "numero": 26,
+      "texto": "Y será tu cuerpo muerto por comida á toda ave del cielo y bestia de la tierra, y no habrá quien las espante."
+    },
+    {
+      "numero": 27,
+      "texto": "Jehová te herirá de la plaga de Egipto, y con almorranas, y con sarna, y con comezón, de que no puedas ser curado."
+    },
+    {
+      "numero": 28,
+      "texto": "Jehová te herirá con locura, y con ceguedad, y con pasmo de corazón."
+    },
+    {
+      "numero": 29,
+      "texto": "Y palparás al mediodía, como palpa el ciego en la oscuridad, y no serás prosperado en tus caminos: y nunca serás sino oprimido y robado todos los días, y no habrá quien te salve."
+    },
+    {
+      "numero": 30,
+      "texto": "Te desposarás con mujer, y otro varón dormirá con ella; edificarás casa, y no habitarás en ella; plantarás viña, y no la vendimiarás."
+    },
+    {
+      "numero": 31,
+      "texto": "Tu buey será matado delante de tus ojos, y tú no comerás de él; tu asno será arrebatado de delante de ti, y no se te volverá; tus ovejas serán dadas á tus enemigos, y no tendrás quien te las rescate."
+    },
+    {
+      "numero": 32,
+      "texto": "Tus hijos y tus hijas serán entregados á otro pueblo, y tus ojos lo verán, y desfallecerán por ellos todo el día: y no habrá fuerza en tu mano."
+    },
+    {
+      "numero": 33,
+      "texto": "El fruto de tu tierra y todo tu trabajo comerá pueblo que no conociste; y nunca serás sino oprimido y quebrantado todos los días."
+    },
+    {
+      "numero": 34,
+      "texto": "Y enloquecerás á causa de lo que verás con tus ojos."
+    },
+    {
+      "numero": 35,
+      "texto": "Herirte ha Jehová con maligna pústula en las rodillas y en las piernas, sin que puedas ser curado: aun desde la planta de tu pie hasta tu mollera."
+    },
+    {
+      "numero": 36,
+      "texto": "Jehová llevará á ti, y á tu rey que hubieres puesto sobre ti, á gente que no conociste tú ni tus padres; y allá servirás á dioses ajenos, al palo y á la piedra."
+    },
+    {
+      "numero": 37,
+      "texto": "Y serás por pasmo, por ejemplo y por fábula, á todos los pueblos á los cuales te llevará Jehová."
+    },
+    {
+      "numero": 38,
+      "texto": "Sacarás mucha simiente al campo, y cogerás poco; porque la langosta lo consumirá."
+    },
+    {
+      "numero": 39,
+      "texto": "Plantarás viñas y labrarás, mas no beberás vino, ni cogerás uvas; porque el gusano las comerá."
+    },
+    {
+      "numero": 40,
+      "texto": "Tendrás olivas en todo tu término, mas no te ungirás con el aceite; porque tu aceituna se caerá."
+    },
+    {
+      "numero": 41,
+      "texto": "Hijos é hijas engendrarás, y no serán para ti; porque irán en cautiverio."
+    },
+    {
+      "numero": 42,
+      "texto": "Toda tu arboleda y el fruto de tu tierra consumirá la langosta."
+    },
+    {
+      "numero": 43,
+      "texto": "El extranjero que estará en medio de ti subirá sobre ti muy alto, y tú serás puesto muy bajo."
+    },
+    {
+      "numero": 44,
+      "texto": "El te prestará á ti, y tú no prestarás á él: él será por cabeza, y tú serás por cola."
+    },
+    {
+      "numero": 45,
+      "texto": "Y vendrán sobre ti todas estas maldiciones, y te perseguirán, y te alcanzarán hasta que perezcas; por cuanto no habrás atendido á la voz de Jehová tu Dios, para guardar sus mandamientos y sus estatutos, que él te mandó:"
+    },
+    {
+      "numero": 46,
+      "texto": "Y serán en ti por señal y por maravilla, y en tu simiente para siempre."
+    },
+    {
+      "numero": 47,
+      "texto": "Por cuanto no serviste á Jehová tu Dios con alegría y con gozo de corazón, por la abundancia de todas las cosas;"
+    },
+    {
+      "numero": 48,
+      "texto": "Servirás por tanto á tus enemigos que enviare Jehová contra ti, con hambre y con sed y con desnudez, y con falta de todas las cosas; y él pondrá yugo de hierro sobre tu cuello, hasta destruirte."
+    },
+    {
+      "numero": 49,
+      "texto": "Jehová traerá sobre ti gente de lejos, del cabo de la tierra, que vuele como águila, gente cuya lengua no entiendas;"
+    },
+    {
+      "numero": 50,
+      "texto": "Gente fiera de rostro, que no tendrá respeto al anciano, ni perdonará al niño:"
+    },
+    {
+      "numero": 51,
+      "texto": "Y comerá el fruto de tu bestia y el fruto de tu tierra, hasta que perezcas: y no te dejará grano, ni mosto, ni aceite, ni la cría de tus vacas, ni los rebaños de tus ovejas, hasta destruirte."
+    },
+    {
+      "numero": 52,
+      "texto": "Y te pondrá cerco en todas tus ciudades, hasta que caigan tus muros altos y encastillados en que tú confías, en toda tu tierra: te cercará, pues, en todas tus ciudades y en toda tu tierra, que Jehová tu Dios te habrá dado."
+    },
+    {
+      "numero": 53,
+      "texto": "Y comerás el fruto de tu vientre, la carne de tus hijos y de tus hijas que Jehová tu Dios te dió, en el cerco y en el apuro con que te angustiará tu enemigo."
+    },
+    {
+      "numero": 54,
+      "texto": "El hombre tierno en ti, y el muy delicado, su ojo será maligno para con su hermano, y para con la mujer de su seno, y para con el resto de sus hijos que le quedaren;"
+    },
+    {
+      "numero": 55,
+      "texto": "Para no dar á alguno de ellos de la carne de sus hijos, que él comerá, porque nada le habrá quedado, en el cerco y en el apuro con que tu enemigo te oprimirá en todas tus ciudades."
+    },
+    {
+      "numero": 56,
+      "texto": "La tierna y la delicada entre vosotros, que nunca la planta de su pie probó á sentar sobre la tierra, de ternura y delicadeza, su ojo será maligno para con el marido de su seno, y para con su hijo, y para con su hija,"
+    },
+    {
+      "numero": 57,
+      "texto": "Y para con su chiquita que sale de entre sus pies, y para con sus hijos que pariere; pues los comerá escondidamente, á falta de todo, en el cerco y en el apuro con que tu enemigo te oprimirá en tus ciudades."
+    },
+    {
+      "numero": 58,
+      "texto": "Si no cuidares de poner por obra todas las palabras de aquesta ley que están escritas en este libro, temiendo este nombre glorioso y terrible, JEHOVÁ TU DIOS,"
+    },
+    {
+      "numero": 59,
+      "texto": "Jehová aumentará maravillosamente tus plagas y las plagas de tu simiente, plagas grandes y estables, y enfermedades malignas y duraderas;"
+    },
+    {
+      "numero": 60,
+      "texto": "Y hará volver sobre ti todos los males de Egipto, delante de los cuales temiste, y se te pegarán."
+    },
+    {
+      "numero": 61,
+      "texto": "Asimismo toda enfermedad y toda plaga que no está escrita en el libro de esta ley, Jehová la enviará sobre ti, hasta que tú seas destruído."
+    },
+    {
+      "numero": 62,
+      "texto": "Y quedaréis en poca gente, en lugar de haber sido como las estrellas del cielo en multitud; por cuanto no obedeciste á la voz de Jehová tu Dios."
+    },
+    {
+      "numero": 63,
+      "texto": "Y será que como Jehová se gozó sobre vosotros para haceros bien, y para multiplicaros, así se gozará Jehová sobre vosotros para arruinaros, y para destruiros; y seréis arrancados de sobre la tierra, á la cual entráis para poseerla."
+    },
+    {
+      "numero": 64,
+      "texto": "Y Jehová te esparcirá por todos los pueblos, desde el un cabo de la tierra hasta el otro cabo de ella; y allí servirás á dioses ajenos que no conociste tú ni tus padres, al leño y á la piedra."
+    },
+    {
+      "numero": 65,
+      "texto": "Y ni aun entre las mismas gentes descansarás, ni la planta de tu pie tendrá reposo; que allí te dará Jehová corazón temeroso, y caimiento de ojos, y tristeza de alma:"
+    },
+    {
+      "numero": 66,
+      "texto": "Y tendrás tu vida como colgada delante de ti, y estarás temeroso de noche y de día, y no confiarás de tu vida."
+    },
+    {
+      "numero": 67,
+      "texto": "Por la mañana dirás: ¡Quién diera fuese la tarde! y á la tarde dirás: ¡Quién diera fuese la mañana! por el miedo de tu corazón con que estarás amedrentado, y por lo que verán tus ojos."
+    },
+    {
+      "numero": 68,
+      "texto": "Y Jehová te hará tornar á Egipto en navíos por el camino del cual te ha dicho: Nunca más volveréis: y allí seréis vendidos á vuestros enemigos por esclavos y por esclavas, y no habrá quien os compre."
+    }
+  ]
+}

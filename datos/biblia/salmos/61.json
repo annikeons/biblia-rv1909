@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 61,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Al Músico principal: sobre Neginoth: Salmo de David. OYE, oh Dios, mi clamor; á mi oración atiende."
+    },
+    {
+      "numero": 2,
+      "texto": "Desde el cabo de la tierra clamaré á ti, cuando mi corazón desmayare: á la peña más alta que yo me conduzcas."
+    },
+    {
+      "numero": 3,
+      "texto": "Porque tú has sido mi refugio, y torre de fortaleza delante del enemigo."
+    },
+    {
+      "numero": 4,
+      "texto": "Yo habitaré en tu tabernáculo para siempre: estaré seguro bajo la cubierta de tus alas."
+    },
+    {
+      "numero": 5,
+      "texto": "Porque tú, oh Dios, has oído mis votos, has dado heredad á los que temen tu nombre."
+    },
+    {
+      "numero": 6,
+      "texto": "Días sobre días añadirás al rey: sus años serán como generación y generación."
+    },
+    {
+      "numero": 7,
+      "texto": "Estará para siempre delante de Dios: misericordia y verdad prepara que lo conserven."
+    },
+    {
+      "numero": 8,
+      "texto": "Así cantaré tu nombre para siempre, pagando mis votos cada día."
+    }
+  ]
+}

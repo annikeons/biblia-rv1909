@@ -1,0 +1,227 @@
+{
+  "version": "RV1909",
+  "libro": "1 Crónicas",
+  "capitulo": 2,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "ESTOS son los hijos de Israel: Rubén, Simeón, Leví, Judá, Issachâr, Zabulón,"
+    },
+    {
+      "numero": 2,
+      "texto": "Dan, José, Benjamín, Nephtalí, Gad, y Aser."
+    },
+    {
+      "numero": 3,
+      "texto": "Los hijos de Judá: Er, Onán, y Sela. Estos tres le nacieron de la hija de Sua, Cananea. Y Er, primogénito de Judá, fué malo delante de Jehová; y matólo."
+    },
+    {
+      "numero": 4,
+      "texto": "Y Thamar su nuera le parió á Phares y á Zara. Todos los hijos de Judá fueron cinco."
+    },
+    {
+      "numero": 5,
+      "texto": "Los hijos de Phares: Hesrón y Hamul."
+    },
+    {
+      "numero": 6,
+      "texto": "Y los hijos de Zara: Zimri, Ethán, Hemán, y Calcol, y Darda; en todos cinco."
+    },
+    {
+      "numero": 7,
+      "texto": "Hijo de Chârmi fué Achâr, el que alborotó á Israel, porque prevaricó en el anatema."
+    },
+    {
+      "numero": 8,
+      "texto": "Azaría fué hijo de Ethán."
+    },
+    {
+      "numero": 9,
+      "texto": "Los hijos que nacieron á Hesrón: Jerameel, Ram, y Chêlubai."
+    },
+    {
+      "numero": 10,
+      "texto": "Y Ram engendró á Aminadab; y Aminadab engendró á Nahasón, príncipe de los hijos de Judá;"
+    },
+    {
+      "numero": 11,
+      "texto": "Y Nahasón engendró á Salma, y Salma engendró á Booz;"
+    },
+    {
+      "numero": 12,
+      "texto": "Y Booz engendró á Obed, y Obed engendró á Isaí;"
+    },
+    {
+      "numero": 13,
+      "texto": "E Isaí engendró á Eliab, su primogénito, y el segundo Abinadab, y Sima el tercero;"
+    },
+    {
+      "numero": 14,
+      "texto": "El cuarto Nathanael, el quinto Radai;"
+    },
+    {
+      "numero": 15,
+      "texto": "El sexto Osem, el séptimo David:"
+    },
+    {
+      "numero": 16,
+      "texto": "De los cuales Sarvia y Abigail fueron hermanas. Los hijos de Sarvia fueron tres: Abisai, Joab, y Asael."
+    },
+    {
+      "numero": 17,
+      "texto": "Abigail engendró á Amasa, cuyo padre fué Jether Ismaelita."
+    },
+    {
+      "numero": 18,
+      "texto": "Caleb hijo de Hesrón engendró á Jerioth de su mujer Azuba. Y los hijos de ella fueron Jeser, Sobad, y Ardón."
+    },
+    {
+      "numero": 19,
+      "texto": "Y muerta Azuba, tomó Caleb por mujer á Ephrata, la cual le parió á Hur."
+    },
+    {
+      "numero": 20,
+      "texto": "Y Hur engendró á Uri, y Uri engendró á Bezaleel."
+    },
+    {
+      "numero": 21,
+      "texto": "Después entró Hesrón á la hija de Machîr padre de Galaad, la cual tomó siendo él de sesenta años, y ella le parió á Segub."
+    },
+    {
+      "numero": 22,
+      "texto": "Y Segub engendró á Jair, el cual tuvo veintitrés ciudades en la tierra de Galaad."
+    },
+    {
+      "numero": 23,
+      "texto": "Y Gesur y Aram tomaron las ciudades de Jair de ellos, y á Cenath con sus aldeas, sesenta lugares. Todos estos fueron de los hijos de Machîr padre de Galaad."
+    },
+    {
+      "numero": 24,
+      "texto": "Y muerto Hesrón en Caleb de Ephrata, Abia mujer de Hesrón le parió á Ashur padre de Tecoa."
+    },
+    {
+      "numero": 25,
+      "texto": "Y los hijos de Jerameel primogénito de Hesrón fueron Ram su primogénito, Buna, Orem, Osem, y Achîa."
+    },
+    {
+      "numero": 26,
+      "texto": "Y tuvo Jerameel otra mujer llamada Atara, que fué madre de Onam."
+    },
+    {
+      "numero": 27,
+      "texto": "Y los hijos de Ram primogénito de Jerameel fueron Maas, Jamín, y Acar."
+    },
+    {
+      "numero": 28,
+      "texto": "Y los hijos de Onam fueron Sammai, y Jada. Los hijos de Sammai: Nadab, y Abisur."
+    },
+    {
+      "numero": 29,
+      "texto": "Y el nombre de la mujer de Abisur fué Abihail, la cual le parió á Abán, y á Molib."
+    },
+    {
+      "numero": 30,
+      "texto": "Y los hijos de Nadab: Seled y Aphaim. Y Seled murió sin hijos."
+    },
+    {
+      "numero": 31,
+      "texto": "E Isi fué hijo de Aphaim; y Sesam, hijo de Isi; é hijo de Sesam, Alai."
+    },
+    {
+      "numero": 32,
+      "texto": "Los hijos de Jada hermano de Simmai: Jether y Jonathán. Y murió Jether sin hijos."
+    },
+    {
+      "numero": 33,
+      "texto": "Y los hijos de Jonathán: Peleth, y Zaza. Estos fueron los hijos de Jerameel."
+    },
+    {
+      "numero": 34,
+      "texto": "Y Sesán no tuvo hijos, sino hijas."
+    },
+    {
+      "numero": 35,
+      "texto": "Y tuvo Sesán un siervo Egipcio, llamado Jarha, al cual dió Sesán por mujer á su hija; y ella le parió á Athai."
+    },
+    {
+      "numero": 36,
+      "texto": "Y Athai engendró á Nathán, y Nathán engendró á Zabad:"
+    },
+    {
+      "numero": 37,
+      "texto": "Y Zabad engendró á Ephlal, y Ephlal engendró á Obed;"
+    },
+    {
+      "numero": 38,
+      "texto": "Y Obed engendró á Jehú, y Jehú engendró á Azarías;"
+    },
+    {
+      "numero": 39,
+      "texto": "Y Azarías engendró á Heles, y Heles engedró á Elasa;"
+    },
+    {
+      "numero": 40,
+      "texto": "Elasa engendró á Sismai, y Sismai engendró á Sallum;"
+    },
+    {
+      "numero": 41,
+      "texto": "Y Sallum engendró á Jecamía, y Jecamía engendró á Elisama."
+    },
+    {
+      "numero": 42,
+      "texto": "Los hijos de Caleb hermano de Jerameel fueron Mesa su primogénito, que fué el padre de Ziph; y los hijos de Maresa padre de Hebrón."
+    },
+    {
+      "numero": 43,
+      "texto": "Y los hijos de Hebrón: Core, y Thaphua, y Recem, y Sema."
+    },
+    {
+      "numero": 44,
+      "texto": "Y Sema engendró á Raham, padre de Jorcaam; y Recem engendró á Sammai."
+    },
+    {
+      "numero": 45,
+      "texto": "Maón fué hijo de Sammai, y Maón padre de Beth-zur."
+    },
+    {
+      "numero": 46,
+      "texto": "Y Epha, concubina de Caleb, le parió á Harán, y á Mosa, y á Gazez. Y Harán engendró á Gazez."
+    },
+    {
+      "numero": 47,
+      "texto": "Y los hijos de Joddai: Regem, Jotham, Gesán, Pelet, Epho, y Saaph."
+    },
+    {
+      "numero": 48,
+      "texto": "Maachâ, concubina de Caleb, le parió á Sebet, y á Thirana."
+    },
+    {
+      "numero": 49,
+      "texto": "Y también le parió á Saaph padre de Madmannah, y á Seva padre de Macbena, y padre de Ghiba. Y Achsa fué hija de Caleb."
+    },
+    {
+      "numero": 50,
+      "texto": "Estos fueron los hijos de Caleb, hijo de Hur, primogénito de Ephrata: Sobal, padre de Chîriath-jearim;"
+    },
+    {
+      "numero": 51,
+      "texto": "Salma, padre de Beth-lehem; Hareph, padre de Beth-gader."
+    },
+    {
+      "numero": 52,
+      "texto": "Y los hijos de Sobal padre de Chîriath-jearim fueron Haroeh, la mitad de los Manahethitas."
+    },
+    {
+      "numero": 53,
+      "texto": "Y las familias de Chîriath-jearim fueron los Ithreos, y los Phuteos, y los Samatheos, y los Misraiteos; de los cuales salieron los Soratitas, y los Estaolitas."
+    },
+    {
+      "numero": 54,
+      "texto": "Los hijos de Salma: Beth-lehem, y los Nethophatitas, los cuales son las coronas de la casa de Joab, y de la mitad de los Manahethitas, los Soraitas."
+    },
+    {
+      "numero": 55,
+      "texto": "Y las familias de los escribas, que moraban en Jabes, fueron los Thiratheos, Simatheos, Sucatheos; los cuales son los Cineos que vinieron de Hamath, padre de la casa de Rechâb."
+    }
+  ]
+}

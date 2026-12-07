@@ -1,0 +1,35 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 14,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Al Músico principal: Salmo de David. DIJO el necio en su corazón: No hay Dios. Corrompiéronse, hicieron obras abominables; no hay quien haga bien."
+    },
+    {
+      "numero": 2,
+      "texto": "Jehová miró desde los cielos sobre los hijos de los hombres, por ver si había algún entendido, que buscara á Dios."
+    },
+    {
+      "numero": 3,
+      "texto": "Todos declinaron, juntamente se han corrompido: no hay quien haga bien, no hay ni siquiera uno."
+    },
+    {
+      "numero": 4,
+      "texto": "¿No tendrán conocimiento todos los que obran iniquidad, que devoran á mi pueblo como si pan comiesen, y á Jehová no invocaron?"
+    },
+    {
+      "numero": 5,
+      "texto": "Allí temblaron de espanto; porque Dios está con la nación de los justos."
+    },
+    {
+      "numero": 6,
+      "texto": "El consejo del pobre habéis escarnecido, por cuanto Jehová es su esperanza."
+    },
+    {
+      "numero": 7,
+      "texto": "¡Quién diese de Sión la salud de Israel! En tornando Jehová la cautividad de su pueblo, se gozará Jacob, y alegraráse Israel."
+    }
+  ]
+}

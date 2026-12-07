@@ -1,0 +1,19 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 134,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Cántico gradual. MIRAD, bendecid á Jehová, vosotros todos los siervos de Jehová, los que en la casa de Jehová estáis por las noches."
+    },
+    {
+      "numero": 2,
+      "texto": "Alzad vuestras manos al santuario, y bendecid á Jehová."
+    },
+    {
+      "numero": 3,
+      "texto": "Bendígate Jehová desde Sión, el cual ha hecho los cielos y la tierra."
+    }
+  ]
+}

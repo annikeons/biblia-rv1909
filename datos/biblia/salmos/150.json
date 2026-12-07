@@ -1,0 +1,31 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 150,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Aleluya. ALABAD á Dios en su santuario: alabadle en la extensión de su fortaleza."
+    },
+    {
+      "numero": 2,
+      "texto": "Alabadle por sus proezas: alabadle conforme á la muchedumbre de su grandeza."
+    },
+    {
+      "numero": 3,
+      "texto": "Alabadle á son de bocina: alabadle con salterio y arpa."
+    },
+    {
+      "numero": 4,
+      "texto": "Alabadle con adufe y flauta: alabadle con cuerdas y órgano."
+    },
+    {
+      "numero": 5,
+      "texto": "Alabadle con címbalos resonantes: alabadle con címbalos de júbilo."
+    },
+    {
+      "numero": 6,
+      "texto": "Todo lo que respira alabe á JAH. Aleluya."
+    }
+  ]
+}

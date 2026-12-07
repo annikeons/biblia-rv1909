@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 12,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Al Músico principal: sobre Seminith: Salmo de David. SALVA, oh Jehová, porque se acabaron los misericordiosos: porque se han acabado los fieles de entre los hijos de los hombres."
+    },
+    {
+      "numero": 2,
+      "texto": "Mentira habla cada uno con su prójimo; con labios lisonjeros, con corazón doble hablan."
+    },
+    {
+      "numero": 3,
+      "texto": "Destruirá Jehová todos los labios lisonjeros, la lengua que habla grandezas;"
+    },
+    {
+      "numero": 4,
+      "texto": "Que dijeron: Por nuestra lengua prevaleceremos; nuestros labios están con nosotros: ¿quién nos es señor?"
+    },
+    {
+      "numero": 5,
+      "texto": "Por la opresión de los pobres, por el gemido de los menesterosos, ahora me levantaré, dice Jehová: pondrélos en salvo del que contra ellos se engríe."
+    },
+    {
+      "numero": 6,
+      "texto": "Las palabras de Jehová, palabras limpias; plata refinada en horno de tierra, purificada siete veces."
+    },
+    {
+      "numero": 7,
+      "texto": "Tú, Jehová, los guardarás; guárdalos para siempre de aquesta generación."
+    },
+    {
+      "numero": 8,
+      "texto": "Cercando andan los malos, mientras son exaltados los más viles de los hijos de los hombres."
+    }
+  ]
+}

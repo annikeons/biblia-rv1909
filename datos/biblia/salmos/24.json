@@ -1,0 +1,47 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 24,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan."
+    },
+    {
+      "numero": 2,
+      "texto": "Porque él la fundó sobre los mares, y afirmóla sobre los ríos."
+    },
+    {
+      "numero": 3,
+      "texto": "¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?"
+    },
+    {
+      "numero": 4,
+      "texto": "El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño."
+    },
+    {
+      "numero": 5,
+      "texto": "El recibirá bendición de Jehová, y justicia del Dios de salud."
+    },
+    {
+      "numero": 6,
+      "texto": "Tal es la generación de los que le buscan, de los que buscan tu rostro, oh Dios de Jacob. (Selah.)"
+    },
+    {
+      "numero": 7,
+      "texto": "Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria."
+    },
+    {
+      "numero": 8,
+      "texto": "¿Quién es este Rey de gloria? Jehová el fuerte y valiente, Jehová el poderoso en batalla."
+    },
+    {
+      "numero": 9,
+      "texto": "Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria."
+    },
+    {
+      "numero": 10,
+      "texto": "¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)"
+    }
+  ]
+}

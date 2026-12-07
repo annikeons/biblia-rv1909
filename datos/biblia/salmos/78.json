@@ -1,0 +1,295 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 78,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Masquil de Asaph. ESCUCHA, pueblo mío, mi ley: inclinad vuestro oído á las palabras de mi boca."
+    },
+    {
+      "numero": 2,
+      "texto": "Abriré mi boca en parábola; hablaré cosas reservadas de antiguo:"
+    },
+    {
+      "numero": 3,
+      "texto": "Las cuales hemos oído y entendido; que nuestros padres nos las contaron."
+    },
+    {
+      "numero": 4,
+      "texto": "No las encubriremos á sus hijos, contando á la generación venidera las alabanzas de Jehová, y su fortaleza, y sus maravillas que hizo."
+    },
+    {
+      "numero": 5,
+      "texto": "El estableció testimonio en Jacob, y pusó ley en Israel; la cual mandó á nuestros padres que la notificasen á sus hijos;"
+    },
+    {
+      "numero": 6,
+      "texto": "Para que lo sepa la generación venidera, y los hijos que nacerán; y los que se levantarán, lo cuenten á sus hijos;"
+    },
+    {
+      "numero": 7,
+      "texto": "A fin de que pongan en Dios su confianza, y no se olviden de las obras de Dios, y guarden sus mandamientos:"
+    },
+    {
+      "numero": 8,
+      "texto": "Y no sean como sus padres, generación contumaz y rebelde; generación que no apercibió su corazón, ni fué fiel para con Dios su espíritu."
+    },
+    {
+      "numero": 9,
+      "texto": "Los hijos de Ephraim armados, flecheros, volvieron las espaldas el día de la batalla."
+    },
+    {
+      "numero": 10,
+      "texto": "No guardaron el pacto de Dios, ni quisieron andar en su ley:"
+    },
+    {
+      "numero": 11,
+      "texto": "Antes se olvidaron de sus obras, y de sus maravillas que les había mostrado."
+    },
+    {
+      "numero": 12,
+      "texto": "Delante de sus padres hizo maravillas en la tierra de Egipto, en el campo de Zoán."
+    },
+    {
+      "numero": 13,
+      "texto": "Rompió la mar, é hízolos pasar; é hizo estar las aguas como en un montón."
+    },
+    {
+      "numero": 14,
+      "texto": "Y llevólos de día con nube, y toda la noche con resplandor de fuego."
+    },
+    {
+      "numero": 15,
+      "texto": "Hendió las peñas en el desierto: y dióles á beber como de grandes abismos;"
+    },
+    {
+      "numero": 16,
+      "texto": "Pues sacó de la peña corrientes, é hizo descender aguas como ríos."
+    },
+    {
+      "numero": 17,
+      "texto": "Empero aun tornaron á pecar contra él, enojando en la soledad al Altísimo."
+    },
+    {
+      "numero": 18,
+      "texto": "Pues tentaron á Dios en su corazón, pidiendo comida á su gusto."
+    },
+    {
+      "numero": 19,
+      "texto": "Y hablaron contra Dios, diciendo: ¿Podrá poner mesa en el desierto?"
+    },
+    {
+      "numero": 20,
+      "texto": "He aquí ha herido la peña, y corrieron aguas, y arroyos salieron ondeando: ¿podrá también dar pan? ¿aparejará carne á su pueblo?"
+    },
+    {
+      "numero": 21,
+      "texto": "Por tanto oyó Jehová, é indignóse: y encendióse el fuego contra Jacob, y el furor subió también contra Israel;"
+    },
+    {
+      "numero": 22,
+      "texto": "Por cuanto no habían creído á Dios, ni habían confiado en su salud:"
+    },
+    {
+      "numero": 23,
+      "texto": "A pesar de que mandó á las nubes de arriba, y abrió las puertas de los cielos,"
+    },
+    {
+      "numero": 24,
+      "texto": "E hizo llover sobre ellos maná para comer, y dióles trigo de los cielos."
+    },
+    {
+      "numero": 25,
+      "texto": "Pan de nobles comió el hombre: envióles comida á hartura."
+    },
+    {
+      "numero": 26,
+      "texto": "Movió el solano en el cielo, y trajo con su fortaleza el austro."
+    },
+    {
+      "numero": 27,
+      "texto": "E hizo llover sobre ellos carne como polvo, y aves de alas como arena de la mar."
+    },
+    {
+      "numero": 28,
+      "texto": "E hízolas caer en medio de su campo, alrededor de sus tiendas."
+    },
+    {
+      "numero": 29,
+      "texto": "Y comieron, y hartáronse mucho: cumplióles pues su deseo."
+    },
+    {
+      "numero": 30,
+      "texto": "No habían quitado de sí su deseo, aun estaba su vianda en su boca,"
+    },
+    {
+      "numero": 31,
+      "texto": "Cuando vino sobre ellos el furor de Dios, y mató los más robustos de ellos, y derribó los escogidos de Israel."
+    },
+    {
+      "numero": 32,
+      "texto": "Con todo esto pecaron aún, y no dieron crédito á sus maravillas."
+    },
+    {
+      "numero": 33,
+      "texto": "Consumió por tanto en nada sus días, y sus años en la tribulación."
+    },
+    {
+      "numero": 34,
+      "texto": "Si los mataba, entonces buscaban á Dios; entonces se volvían solícitos en busca suya."
+    },
+    {
+      "numero": 35,
+      "texto": "Y acordábanse que Dios era su refugio, y el Dios Alto su redentor."
+    },
+    {
+      "numero": 36,
+      "texto": "Mas le lisonjeaban con su boca, y con su lengua le mentían:"
+    },
+    {
+      "numero": 37,
+      "texto": "Pues sus corazones no eran rectos con él, ni estuvieron firmes en su pacto."
+    },
+    {
+      "numero": 38,
+      "texto": "Empero él misericordioso, perdonaba la maldad, y no los destruía: y abundó para apartar su ira, y no despertó todo su enojo."
+    },
+    {
+      "numero": 39,
+      "texto": "Y acordóse que eran carne; soplo que va y no vuelve."
+    },
+    {
+      "numero": 40,
+      "texto": "¡Cuántas veces lo ensañaron en el desierto, lo enojaron en la soledad!"
+    },
+    {
+      "numero": 41,
+      "texto": "Y volvían, y tentaban á Dios, y ponían límite al Santo de Israel."
+    },
+    {
+      "numero": 42,
+      "texto": "No se acordaron de su mano, del día que los redimió de angustia;"
+    },
+    {
+      "numero": 43,
+      "texto": "Cuando puso en Egipto sus señales, y sus maravillas en el campo de Zoán;"
+    },
+    {
+      "numero": 44,
+      "texto": "Y volvió sus ríos en sangre, y sus corrientes, porque no bebiesen."
+    },
+    {
+      "numero": 45,
+      "texto": "Envió entre ellos una mistura de moscas que los comían, y ranas que los destruyeron."
+    },
+    {
+      "numero": 46,
+      "texto": "Dió también al pulgón sus frutos, y sus trabajos á la langosta."
+    },
+    {
+      "numero": 47,
+      "texto": "Sus viñas destruyó con granizo, y sus higuerales con piedra;"
+    },
+    {
+      "numero": 48,
+      "texto": "Y entregó al pedrisco sus bestias, y al fuego sus ganados."
+    },
+    {
+      "numero": 49,
+      "texto": "Envió sobre ellos el furor de su saña, ira y enojo y angustia, con misión de malos ángeles."
+    },
+    {
+      "numero": 50,
+      "texto": "Dispuso el camino á su furor; no eximió la vida de ellos de la muerte, sino que entregó su vida á la mortandad."
+    },
+    {
+      "numero": 51,
+      "texto": "E hirió á todo primogénito en Egipto, las primicias de las fuerzas en las tiendas de Châm."
+    },
+    {
+      "numero": 52,
+      "texto": "Empero hizo salir á su pueblo como ovejas, y llevólos por el desierto, como un rebaño."
+    },
+    {
+      "numero": 53,
+      "texto": "Y guiólos con seguridad, que no tuvieron miedo; y la mar cubrió á sus enemigos."
+    },
+    {
+      "numero": 54,
+      "texto": "Metiólos después en los términos de su santuario, en este monte que ganó su mano derecha."
+    },
+    {
+      "numero": 55,
+      "texto": "Y echó las gentes de delante de ellos, y repartióles una herencia con cuerdas; é hizo habitar en sus moradas á las tribus de Israel."
+    },
+    {
+      "numero": 56,
+      "texto": "Mas tentaron y enojaron al Dios Altísimo, y no guardaron sus testimonios;"
+    },
+    {
+      "numero": 57,
+      "texto": "Sino que se volvieron, y se rebelaron como sus padres: volviéronse como arco engañoso."
+    },
+    {
+      "numero": 58,
+      "texto": "Y enojáronlo con sus altos, y provocáronlo á celo con sus esculturas."
+    },
+    {
+      "numero": 59,
+      "texto": "Oyólo Dios, y enojóse, y en gran manera aborreció á Israel."
+    },
+    {
+      "numero": 60,
+      "texto": "Dejó por tanto el tabernáculo de Silo, la tienda en que habitó entre los hombres;"
+    },
+    {
+      "numero": 61,
+      "texto": "Y dió en cautividad su fortaleza, y su gloria en mano del enemigo."
+    },
+    {
+      "numero": 62,
+      "texto": "Entregó también su pueblo á cuchillo, y airóse contra su heredad."
+    },
+    {
+      "numero": 63,
+      "texto": "El fuego devoró sus mancebos, y sus vírgenes no fueron loadas en cantos nupciales."
+    },
+    {
+      "numero": 64,
+      "texto": "Sus sacerdotes cayeron á cuchillo, y sus viudas no lamentaron."
+    },
+    {
+      "numero": 65,
+      "texto": "Entonces despertó el Señor á la manera del que ha dormido, como un valiente que grita excitado del vino:"
+    },
+    {
+      "numero": 66,
+      "texto": "E hirió á sus enemigos en las partes posteriores: dióles perpetua afrenta."
+    },
+    {
+      "numero": 67,
+      "texto": "Y desechó el tabernáculo de José, y no escogió la tribu de Ephraim;"
+    },
+    {
+      "numero": 68,
+      "texto": "Sino que escogió la tribu de Judá, el monte de Sión, al cual amó."
+    },
+    {
+      "numero": 69,
+      "texto": "Y edificó su santuario á manera de eminencia, como la tierra que cimentó para siempre."
+    },
+    {
+      "numero": 70,
+      "texto": "Y eligió á David su siervo, y tomólo de las majadas de las ovejas:"
+    },
+    {
+      "numero": 71,
+      "texto": "De tras las paridas lo trajo, para que apacentase á Jacob su pueblo, y á Israel su heredad."
+    },
+    {
+      "numero": 72,
+      "texto": "Y apacentólos con entereza de su corazón; y pastoreólos con la pericia de sus manos."
+    }
+  ]
+}

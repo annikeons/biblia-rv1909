@@ -1,0 +1,19 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 133,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Cántico gradual: de David. ¡MIRAD cuán bueno y cuán delicioso es habitar los hermanos igualmente en uno!"
+    },
+    {
+      "numero": 2,
+      "texto": "Es como el buen óleo sobre la cabeza, el cual desciende sobre la barba, la barba de Aarón, y que baja hasta el borde de sus vestiduras;"
+    },
+    {
+      "numero": 3,
+      "texto": "Como el rocío de Hermón, que desciende sobre los montes de Sión: porque allí envía Jehová bendición, y vida eterna."
+    }
+  ]
+}

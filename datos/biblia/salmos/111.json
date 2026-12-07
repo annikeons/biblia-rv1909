@@ -1,0 +1,47 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 111,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Aleluya. ALABARÉ á Jehová con todo el corazón, en la compañía y congregación de los rectos."
+    },
+    {
+      "numero": 2,
+      "texto": "Grandes son las obras de Jehová; buscadas de todos los que las quieren."
+    },
+    {
+      "numero": 3,
+      "texto": "Gloria y hermosura es su obra; y su justicia permanece para siempre."
+    },
+    {
+      "numero": 4,
+      "texto": "Hizo memorables sus maravillas: clemente y misericordioso es Jehová."
+    },
+    {
+      "numero": 5,
+      "texto": "Dió mantenimiento á los que le temen; para siempre se acordará de su pacto."
+    },
+    {
+      "numero": 6,
+      "texto": "El poder de sus obras anunció á su pueblo, dándole la heredad de las gentes."
+    },
+    {
+      "numero": 7,
+      "texto": "Las obras de sus manos son verdad y juicio: fieles son todos sus mandamientos;"
+    },
+    {
+      "numero": 8,
+      "texto": "Afirmados por siglo de siglo, hechos en verdad y en rectitud."
+    },
+    {
+      "numero": 9,
+      "texto": "Redención ha enviado á su pueblo; para siempre ha ordenado su pacto: santo y terrible es su nombre."
+    },
+    {
+      "numero": 10,
+      "texto": "El principio de la sabiduría es el temor de Jehová: buen entendimiento tienen cuantos ponen aquéllos por obra: su loor permanece para siempre."
+    }
+  ]
+}

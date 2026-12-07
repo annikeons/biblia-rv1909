@@ -1,0 +1,191 @@
+{
+  "version": "RV1909",
+  "libro": "Mateo",
+  "capitulo": 25,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "ENTONCES el reino de los cielos será semejante á diez vírgenes, que tomando sus lámparas, salieron á recibir al esposo."
+    },
+    {
+      "numero": 2,
+      "texto": "Y las cinco de ellas eran prudentes, y las cinco fatuas."
+    },
+    {
+      "numero": 3,
+      "texto": "Las que eran fatuas, tomando sus lámparas, no tomaron consigo aceite;"
+    },
+    {
+      "numero": 4,
+      "texto": "Mas las prudentes tomaron aceite en sus vasos, juntamente con sus lámparas."
+    },
+    {
+      "numero": 5,
+      "texto": "Y tardándose el esposo, cabecearon todas, y se durmieron."
+    },
+    {
+      "numero": 6,
+      "texto": "Y á la media noche fué oído un clamor: He aquí, el esposo viene; salid á recibirle."
+    },
+    {
+      "numero": 7,
+      "texto": "Entonces todas aquellas vírgenes se levantaron, y aderezaron sus lámparas."
+    },
+    {
+      "numero": 8,
+      "texto": "Y las fatuas dijeron á las prudentes: Dadnos de vuestro aceite; porque nuestras lámparas se apagan."
+    },
+    {
+      "numero": 9,
+      "texto": "Mas las prudentes respondieron, diciendo: Porque no nos falte á nosotras y á vosotras, id antes á los que venden, y comprad para vosotras."
+    },
+    {
+      "numero": 10,
+      "texto": "Y mientras que ellas iban á comprar, vino el esposo; y las que estaban apercibidas, entraron con él á las bodas; y se cerró la puerta."
+    },
+    {
+      "numero": 11,
+      "texto": "Y después vinieron también las otras vírgenes, diciendo: Señor, Señor, ábrenos."
+    },
+    {
+      "numero": 12,
+      "texto": "Mas respondiendo él, dijo: De cierto os digo, que no os conozco."
+    },
+    {
+      "numero": 13,
+      "texto": "Velad, pues, porque no sabéis el día ni la hora en que el Hijo del hombre ha de venir."
+    },
+    {
+      "numero": 14,
+      "texto": "Porque el reino de los cielos es como un hombre que partiéndose lejos llamó á sus siervos, y les entregó sus bienes."
+    },
+    {
+      "numero": 15,
+      "texto": "Y á éste dió cinco talentos, y al otro dos, y al otro uno: á cada uno conforme á su facultad; y luego se partió lejos."
+    },
+    {
+      "numero": 16,
+      "texto": "Y el que había recibido cinco talentos se fué, y granjeó con ellos, é hizo otros cinco talentos."
+    },
+    {
+      "numero": 17,
+      "texto": "Asimismo el que había recibido dos, ganó también él otros dos."
+    },
+    {
+      "numero": 18,
+      "texto": "Mas el que había recibido uno, fué y cavó en la tierra, y escondió el dinero de su señor."
+    },
+    {
+      "numero": 19,
+      "texto": "Y después de mucho tiempo, vino el señor de aquellos siervos, é hizo cuentas con ellos."
+    },
+    {
+      "numero": 20,
+      "texto": "Y llegando el que había recibido cinco talentos, trajo otros cinco talentos, diciendo: Señor, cinco talentos me entregaste; he aquí otros cinco talentos he ganado sobre ellos."
+    },
+    {
+      "numero": 21,
+      "texto": "Y su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor."
+    },
+    {
+      "numero": 22,
+      "texto": "Y llegando también el que había recibido dos talentos, dijo: Señor, dos talentos me entregaste; he aquí otros dos talentos he ganado sobre ellos."
+    },
+    {
+      "numero": 23,
+      "texto": "Su señor le dijo: Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré: entra en el gozo de tu señor."
+    },
+    {
+      "numero": 24,
+      "texto": "Y llegando también el que había recibido un talento, dijo: Señor, te conocía que eres hombre duro, que siegas donde no sembraste, y recoges donde no esparciste;"
+    },
+    {
+      "numero": 25,
+      "texto": "Y tuve miedo, y fuí, y escondí tu talento en la tierra: he aquí tienes lo que es tuyo."
+    },
+    {
+      "numero": 26,
+      "texto": "Y respondiendo su señor, le dijo: Malo y negligente siervo, sabías que siego donde no sembré y que recojo donde no esparcí;"
+    },
+    {
+      "numero": 27,
+      "texto": "Por tanto te convenía dar mi dinero á los banqueros, y viniendo yo, hubiera recibido lo que es mío con usura."
+    },
+    {
+      "numero": 28,
+      "texto": "Quitadle pues el talento, y dadlo al que tiene diez talentos."
+    },
+    {
+      "numero": 29,
+      "texto": "Porque á cualquiera que tuviere, le será dado, y tendrá más; y al que no tuviere, aun lo que tiene le será quitado."
+    },
+    {
+      "numero": 30,
+      "texto": "Y al siervo inútil echadle en las tinieblas de afuera: allí será el lloro y el crujir de dientes."
+    },
+    {
+      "numero": 31,
+      "texto": "Y cuando el Hijo del hombre venga en su gloria, y todos los santos ángeles con él, entonces se sentará sobre el trono de su gloria."
+    },
+    {
+      "numero": 32,
+      "texto": "Y serán reunidas delante de él todas las gentes: y los apartará los unos de los otros, como aparta el pastor las ovejas de los cabritos."
+    },
+    {
+      "numero": 33,
+      "texto": "Y pondrá las ovejas á su derecha, y los cabritos á la izquierda."
+    },
+    {
+      "numero": 34,
+      "texto": "Entonces el Rey dirá á los que estarán á su derecha: Venid, benditos de mi Padre, heredad el reino preparado para vosotros desde la fundación del mundo:"
+    },
+    {
+      "numero": 35,
+      "texto": "Porque tuve hambre, y me disteis de comer; tuve sed, y me disteis de beber; fuí huésped, y me recogisteis;"
+    },
+    {
+      "numero": 36,
+      "texto": "Desnudo, y me cubristeis; enfermo, y me visitasteis; estuve en la cárcel, y vinisteis á mí."
+    },
+    {
+      "numero": 37,
+      "texto": "Entonces los justos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, y te sustentamos? ¿ó sediento, y te dimos de beber?"
+    },
+    {
+      "numero": 38,
+      "texto": "¿Y cuándo te vimos huésped, y te recogimos? ¿ó desnudo, y te cubrimos?"
+    },
+    {
+      "numero": 39,
+      "texto": "¿O cuándo te vimos enfermo, ó en la cárcel, y vinimos á ti?"
+    },
+    {
+      "numero": 40,
+      "texto": "Y respondiendo el Rey, les dirá: De cierto os digo que en cuanto lo hicisteis á uno de estos mis hermanos pequeñitos, á mí lo hicisteis."
+    },
+    {
+      "numero": 41,
+      "texto": "Entonces dirá también á los que estarán á la izquierda: Apartaos de mí, malditos, al fuego eterno preparado para el diablo y para sus ángeles:"
+    },
+    {
+      "numero": 42,
+      "texto": "Porque tuve hambre, y no me disteis de comer; tuve sed, y no me disteis de beber;"
+    },
+    {
+      "numero": 43,
+      "texto": "Fuí huésped, y no me recogisteis; desnudo, y no me cubristeis; enfermo, y en la cárcel, y no me visitasteis."
+    },
+    {
+      "numero": 44,
+      "texto": "Entonces también ellos le responderán, diciendo: Señor, ¿cuándo te vimos hambriento, ó sediento, ó huésped, ó desnudo, ó enfermo, ó en la cárcel, y no te servimos?"
+    },
+    {
+      "numero": 45,
+      "texto": "Entonces les responderá, diciendo: De cierto os digo que en cuanto no lo hicisteis á uno de estos pequeñitos, ni á mí lo hicisteis."
+    },
+    {
+      "numero": 46,
+      "texto": "E irán éstos al tormento eterno, y los justos á la vida eterna."
+    }
+  ]
+}

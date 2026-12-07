@@ -1,0 +1,43 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 149,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Aleluya. CANTAD á Jehová canción nueva: su alabanza sea en la congregación de los santos."
+    },
+    {
+      "numero": 2,
+      "texto": "Alégrese Israel en su Hacedor: los hijos de Sión se gocen en su Rey."
+    },
+    {
+      "numero": 3,
+      "texto": "Alaben su nombre con corro: con adufe y arpa á él canten."
+    },
+    {
+      "numero": 4,
+      "texto": "Porque Jehová toma contentamiento con su pueblo: hermoseará á los humildes con salud."
+    },
+    {
+      "numero": 5,
+      "texto": "Gozarse han los píos con gloria: cantarán sobre sus camas."
+    },
+    {
+      "numero": 6,
+      "texto": "Ensalzamientos de Dios modularán en sus gargantas, y espadas de dos filos habrá en sus manos;"
+    },
+    {
+      "numero": 7,
+      "texto": "Para hacer venganza de las gentes, y castigo en los pueblos;"
+    },
+    {
+      "numero": 8,
+      "texto": "Para aprisionar sus reyes en grillos, y sus nobles con cadenas de hierro;"
+    },
+    {
+      "numero": 9,
+      "texto": "Para ejecutar en ellos el juicio escrito: gloria será esta para todos sus santos. Aleluya."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 15,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David. JEHOVÁ, ¿quién habitará en tu tabernáculo? ¿quién residirá en el monte de tu santidad?"
+    },
+    {
+      "numero": 2,
+      "texto": "El que anda en integridad, y obra justicia, y habla verdad en su corazón."
+    },
+    {
+      "numero": 3,
+      "texto": "El que no detrae con su lengua, ni hace mal á su prójimo, ni contra su prójimo acoge oprobio alguno."
+    },
+    {
+      "numero": 4,
+      "texto": "Aquel á cuyos ojos es menospreciado el vil; mas honra á los que temen á Jehová: y habiendo jurado en daño suyo, no por eso muda."
+    },
+    {
+      "numero": 5,
+      "texto": "Quien su dinero no dió á usura, ni contra el inocente tomó cohecho. El que hace estas cosas, no resbalará para siempre."
+    }
+  ]
+}

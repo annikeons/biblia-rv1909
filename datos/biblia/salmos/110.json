@@ -1,0 +1,35 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 110,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David. JEHOVÁ dijo á mi Señor: Siéntate á mi diestra, en tanto que pongo tus enemigos por estrado de tus pies."
+    },
+    {
+      "numero": 2,
+      "texto": "La vara de tu fortaleza enviará Jehová desde Sión: domina en medio de tus enemigos."
+    },
+    {
+      "numero": 3,
+      "texto": "Tu pueblo serálo de buena voluntad en el día de tu poder, en la hermosura de la santidad: desde el seno de la aurora, tienes tú el rocío de tu juventud."
+    },
+    {
+      "numero": 4,
+      "texto": "Juró Jehová, y no se arrepentirá: Tú eres sacerdote para siempre según el orden de Melchîsedech."
+    },
+    {
+      "numero": 5,
+      "texto": "El Señor á tu diestra herirá á los reyes en el día de su furor."
+    },
+    {
+      "numero": 6,
+      "texto": "Juzgará en las gentes, llenarálas de cadáveres: herirá las cabezas en muchas tierras."
+    },
+    {
+      "numero": 7,
+      "texto": "Del arroyo beberá en el camino: por lo cual levantará cabeza."
+    }
+  ]
+}

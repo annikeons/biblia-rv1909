@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 124,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Cántico gradual: de David. A NO haber estado Jehová por nosotros, diga ahora Israel;"
+    },
+    {
+      "numero": 2,
+      "texto": "A no haber estado Jehová por nosotros, cuando se levantaron contra nosotros los hombres,"
+    },
+    {
+      "numero": 3,
+      "texto": "Vivos nos habrían entonces tragado, cuando se encendió su furor en nosotros."
+    },
+    {
+      "numero": 4,
+      "texto": "Entonces nos habrían inundado las aguas; sobre nuestra alma hubiera pasado el torrente:"
+    },
+    {
+      "numero": 5,
+      "texto": "Hubieran entonces pasado sobre nuestra alma las aguas soberbias."
+    },
+    {
+      "numero": 6,
+      "texto": "Bendito Jehová, que no nos dió por presa á sus dientes."
+    },
+    {
+      "numero": 7,
+      "texto": "Nuestra alma escapó cual ave del lazo de los cazadores: quebróse el lazo, y escapamos nosotros."
+    },
+    {
+      "numero": 8,
+      "texto": "Nuestro socorro es en el nombre de Jehová, que hizo el cielo y la tierra."
+    }
+  ]
+}

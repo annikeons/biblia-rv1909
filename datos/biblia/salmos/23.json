@@ -1,0 +1,31 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 23,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de David. JEHOVÁ es mi pastor; nada me faltará."
+    },
+    {
+      "numero": 2,
+      "texto": "En lugares de delicados pastos me hará yacer: junto á aguas de reposo me pastoreará."
+    },
+    {
+      "numero": 3,
+      "texto": "Confortará mi alma; guiaráme por sendas de justicia por amor de su nombre."
+    },
+    {
+      "numero": 4,
+      "texto": "Aunque ande en valle de sombra de muerte, no temeré mal alguno; porque tú estarás conmigo: tu vara y tu cayado me infundirán aliento."
+    },
+    {
+      "numero": 5,
+      "texto": "Aderezarás mesa delante de mí, en presencia de mis angustiadores: ungiste mi cabeza con aceite: mi copa está rebosando."
+    },
+    {
+      "numero": 6,
+      "texto": "Ciertamente el bien y la misericordia me seguirán todos los días de mi vida: y en la casa de Jehová moraré por largos días."
+    }
+  ]
+}

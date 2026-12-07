@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Levítico",
+  "capitulo": 12,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Y HABLÓ Jehová á Moisés, diciendo:"
+    },
+    {
+      "numero": 2,
+      "texto": "Habla á los hijos de Israel, diciendo: La mujer cuando concibiere y pariere varón, será inmunda siete días; conforme á los días que está separada por su menstruo, será inmunda."
+    },
+    {
+      "numero": 3,
+      "texto": "Y al octavo día circuncidará la carne de su prepucio."
+    },
+    {
+      "numero": 4,
+      "texto": "Mas ella permanecerá treinta y tres días en la sangre de su purgación: ninguna cosa santa tocará, ni vendrá al santuario, hasta que sean cumplidos los días de su purgación."
+    },
+    {
+      "numero": 5,
+      "texto": "Y si pariere hembra será inmunda dos semanas, conforme á su separación, y sesenta y seis días estará purificándose de su sangre."
+    },
+    {
+      "numero": 6,
+      "texto": "Y cuando los días de su purgación fueren cumplidos, por hijo ó por hija, traerá un cordero de un año para holocausto, y un palomino ó una tórtola para expiación, á la puerta del tabernáculo del testimonio, al sacerdote:"
+    },
+    {
+      "numero": 7,
+      "texto": "Y él ofrecerá delante de Jehová, y hará expiación por ella, y será limpia del flujo de su sangre. Esta es la ley de la que pariere varón ó hembra."
+    },
+    {
+      "numero": 8,
+      "texto": "Y si no alcanzare su mano lo suficiente para un cordero, tomará entonces dos tórtolas ó dos palominos, uno para holocausto, y otro para expiación: y el sacerdote hará expiación por ella, y será limpia."
+    }
+  ]
+}

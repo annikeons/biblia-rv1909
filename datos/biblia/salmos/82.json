@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 82,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Salmo de Asaph. DIOS está en la reunión de los dioses; en medio de los dioses juzga."
+    },
+    {
+      "numero": 2,
+      "texto": "¿Hasta cuándo juzgaréis injustamente, y aceptaréis las personas de los impíos? (Selah.)"
+    },
+    {
+      "numero": 3,
+      "texto": "Defended al pobre y al huérfano: haced justicia al afligido y al menesteroso."
+    },
+    {
+      "numero": 4,
+      "texto": "Librad al afligido y al necesitado: libradlo de mano de los impíos."
+    },
+    {
+      "numero": 5,
+      "texto": "No saben, no entienden, andan en tinieblas: vacilan todos los cimientos de la tierra."
+    },
+    {
+      "numero": 6,
+      "texto": "Yo dije: Vosotros sois dioses, é hijos todos vosotros del Altísimo."
+    },
+    {
+      "numero": 7,
+      "texto": "Empero como hombres moriréis, y caeréis como cualquiera de los tiranos."
+    },
+    {
+      "numero": 8,
+      "texto": "Levántate, oh Dios, juzga la tierra: porque tú heredarás en todas las gentes."
+    }
+  ]
+}

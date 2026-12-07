@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 129,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "Cántico gradual. MUCHO me han angustiado desde mi juventud, puede decir ahora Israel;"
+    },
+    {
+      "numero": 2,
+      "texto": "Mucho me han angustiado desde mi juventud; mas no prevalecieron contra mí."
+    },
+    {
+      "numero": 3,
+      "texto": "Sobre mis espaldas araron los aradores: hicieron largos surcos."
+    },
+    {
+      "numero": 4,
+      "texto": "Jehová es justo; cortó las coyundas de los impíos."
+    },
+    {
+      "numero": 5,
+      "texto": "Serán avergonzados y vueltos atrás todos los que aborrecen á Sión."
+    },
+    {
+      "numero": 6,
+      "texto": "Serán como la hierba de los tejados, que se seca antes que crezca:"
+    },
+    {
+      "numero": 7,
+      "texto": "De la cual no hinchió segador su mano, ni sus brazos el que hace gavillas."
+    },
+    {
+      "numero": 8,
+      "texto": "Ni dijeron los que pasaban: Bendición de Jehová sea sobre vosotros; os bendecimos en el nombre de Jehová."
+    }
+  ]
+}

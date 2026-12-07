@@ -1,0 +1,39 @@
+{
+  "version": "RV1909",
+  "libro": "Salmos",
+  "capitulo": 114,
+  "versiculos": [
+    {
+      "numero": 1,
+      "texto": "CUANDO salió Israel de Egipto, la casa de Jacob del pueblo bárbaro,"
+    },
+    {
+      "numero": 2,
+      "texto": "Judá fué su consagrada heredad, Israel su señorío."
+    },
+    {
+      "numero": 3,
+      "texto": "La mar vió, y huyó; el Jordán se volvió atrás."
+    },
+    {
+      "numero": 4,
+      "texto": "Los montes saltaron como carneros: los collados como corderitos."
+    },
+    {
+      "numero": 5,
+      "texto": "¿Qué tuviste, oh mar, que huiste? ¿y tú, oh Jordán, que te volviste atrás?"
+    },
+    {
+      "numero": 6,
+      "texto": "Oh montes, ¿por qué saltasteis como carneros, y vosotros, collados, como corderitos?"
+    },
+    {
+      "numero": 7,
+      "texto": "A la presencia del Señor tiembla la tierra, á la presencia del Dios de Jacob;"
+    },
+    {
+      "numero": 8,
+      "texto": "El cual tornó la peña en estanque de aguas, y en fuente de aguas la roca."
+    }
+  ]
+}
